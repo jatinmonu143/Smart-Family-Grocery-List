@@ -49,3 +49,9 @@ app.*.map.json
 
 .env
 *.grocery
+
+*.jks
+*.keystore
+key.properties
+.env.*
+!.env.example
