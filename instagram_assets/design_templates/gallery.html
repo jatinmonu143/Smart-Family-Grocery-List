@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Instagram campaign · Smart Family Grocery List</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Body;src:url(../brand_assets/dm-sans.woff2);font-weight:100 1000}
+@font-face{font-family:Display;src:url(../brand_assets/bricolage-grotesque.woff2);font-weight:200 800}
+@font-face{font-family:Accent;src:url(../brand_assets/fraunces.woff2);font-style:italic;font-weight:100 900}
+*{box-sizing:border-box}
+body{font:16px/1.5 Body,system-ui,sans-serif;background:#fafaf4;color:#0b3d30;margin:0}
+main,.wrap{width:min(1460px,91%);margin:auto}
+header{background:#083f32;color:white}
+header .wrap, .brand, .tools, .bar, .hero,.metrics,nav,.cardfoot,.labels,.headrow,.pager,.actions,.filters{display:flex;align-items:center}
+header .wrap,.bar,.hero,.cardfoot,.headrow,.pager,.filters{justify-content:space-between}
+header .wrap{padding-block:21px}
+.brand{gap:12px;font-size:19px;font-weight:770;letter-spacing:-.6px}
+.brand img{width:44px;height:44px;border-radius:13px;outline:1px solid #ffffff61}
+.tools{gap:24px}
+button,input,a{font:inherit;color:inherit}
+button,a{cursor:pointer}
+button{border:0;background:transparent;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #df602e;outline-offset:3px}
+a{text-decoration:none;font-weight:650}
+a:hover{text-decoration:underline}
+.tools a{font-size:14px}
+.btn{font-weight:730;font-size:15px;background:#0c513b;color:white;padding:12px 20px;border-radius:60px}
+header .btn{background:#dcf774;color:#093a2c}
+.hero{background:linear-gradient(103deg,#fff5cd,#ffe79f);border-radius:26px;overflow:hidden;padding:38px 5% 32px;margin-top:32px;position:relative;isolation:isolate}
+.hero:after{content:"";position:absolute;border-radius:50%;width:42%;height:145%;right:-2%;background:#ffd574;bottom:-58%;z-index:-2}
+.hero .heroillustration{position:absolute;right:1.2%;width:39%;height:97%;object-fit:contain;object-position:bottom center;bottom:0;z-index:-1}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Display,sans-serif;font-weight:800;line-height:1.03;letter-spacing:-.044em}
+h1{font-size:clamp(3rem,6.4vw,6.9rem);margin:14px 0 18px}
+h1 em{font-family:Accent,serif;font-weight:620;color:#a8391b}
+h2{font-size:clamp(26px,2.3vw,39px)}
+h3{font-size:21px;letter-spacing:-.025em;line-height:1.15}
+.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:850;text-transform:uppercase}
+.metrics{font-size:16px;gap:10px;flex-wrap:wrap;font-weight:590}
+.metrics i{height:4px;width:4px;border-radius:50%;background:currentColor}
+nav{gap:6px;flex-wrap:wrap}
+nav button,.seg button{font-weight:690;font-size:14px;padding:10px 15px;border-radius:36px;white-space:nowrap}
+nav button[aria-pressed=true],.seg button.active{color:#fff;background:#093f32}
+nav button:hover:not([aria-pressed=true]),.seg button:hover:not(.active){background:#e1eddc}
+.filters{gap:18px;margin:29px 0 18px;border-bottom:1px solid #ceded0;padding-bottom:23px;flex-wrap:wrap}
+input{background:white;border:1px solid #c9ddce;border-radius:30px;padding:10px 18px;max-width:220px;font-size:15px}
+.bar{margin:30px 0 23px;gap:12px}
+.subtle,.labels{font-size:14px;font-weight:560;color:#487164}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 20px}
+.card{min-width:0}
+.picture{width:100%;display:block;border-radius:16px;overflow:hidden;position:relative}
+.picture img{width:100%;height:auto;display:block;transition:transform .25s}
+.picture:hover img{transform:scale(1.025)}
+.cardfoot{align-items:flex-start;gap:9px;padding:15px 1px 0}
+.cardfoot h3{margin-bottom:7px}
+.cardfoot .subtle{font-size:13px}
+.copy{display:grid;place-items:center;flex:none;border:1px solid #cfdfd5;border-radius:50%;background:#fff;width:39px;height:39px}
+.copy:hover{background:#def5bd}
+.campaign{margin:0 0 33px}
+.campaign h3{font-size:25px;margin-bottom:18px}
+.campaign .cards{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.campaign article h3{font-size:17px;margin:0 0 7px}
+.campaign .copy{width:31px;height:31px}
+#profile{margin:auto;max-width:850px}
+#profile .cards{grid-template-columns:repeat(3,1fr);gap:4px}
+#profile .picture{border-radius:0;aspect-ratio:3/4}
+#profile .picture img{height:100%;object-fit:cover}
+#profile .brand{padding:18px 0}
+.stack{position:absolute;top:9px;right:9px;background:#093f32e6;color:white;font-size:12px;font-weight:720;padding:4px 11px;border-radius:20px}
+footer{padding:34px 0 58px;border-top:1px solid #c9ddce;margin-top:44px;color:#426555;font-size:14px}
+dialog{max-width:min(1130px,94vw);width:100%;padding:0;border:none;border-radius:25px;color:inherit;background:#fffef8;max-height:94dvh}
+dialog::backdrop{background:#021b14c9;backdrop-filter:blur(6px)}
+.detail{display:grid;grid-template-columns:minmax(0,55%) minmax(0,45%)}
+.viewer{display:grid;place-items:center;padding:24px;background:#ecf1e6}
+#full{display:block;max-width:100%;max-height:82dvh;object-fit:contain;box-shadow:0 8px 22px #052e1616}
+.info{padding:24px 30px;overflow:auto;max-height:92dvh}
+.info h2{font-size:32px;margin:16px 0}
+.labels{flex-wrap:wrap;gap:6px 12px;padding-bottom:15px}
+.labels b{color:#116034}
+.pager{padding:12px 0;border-top:1px solid #dae5db;border-bottom:1px solid #dae5db;gap:12px;font-size:15px}
+.pager button{font-size:24px;font-weight:750;line-height:25px;width:39px;height:39px;background:#edf2e8;border-radius:50%}
+#close{font-size:30px;line-height:1.2;border-radius:50%;background:#f0f3e8;width:39px;height:39px;flex:none}
+.info h3{margin:22px 0 12px}
+.info p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+.actions{flex-wrap:wrap;gap:8px 17px;margin:15px 0}
+.actions a{font-size:14px}
+details{border-top:1px solid #dae5db;padding:13px 0 4px;font-size:15px}
+summary{font-weight:750;cursor:pointer}
+details p{padding:12px 0}
+#thumbrow{display:flex;gap:8px;margin-top:11px}
+#thumbrow button{width:15.7%;border-radius:7px;overflow:hidden;opacity:.7}
+#thumbrow button.cur{outline:3px solid #16803c;opacity:1}
+#thumbrow img{width:100%;display:block}
+#feedback{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:20;background:#073f30;color:white;border-radius:50px;padding:10px 22px;display:none;white-space:nowrap}
+@media(max-width:1200px){.cards,.campaign .cards{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .heroillustration{width:36%}}
+@media(max-width:810px){.cards,.campaign .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 13px}.detail{display:block}.info{max-height:none}.tools a:not(.btn){display:none}.tools .btn{font-size:13px;padding:9px 15px}.viewer{padding:12px}#full{max-height:57dvh}#close{position:absolute;top:15px;right:15px;box-shadow:0 1px 7px #18392c3b}.brand{font-size:17px}.hero{padding:26px 23px}.metrics{font-size:13px;gap:6px}.hero .heroillustration{width:33%}h1{font-size:7vw}.cardfoot h3{font-size:17px}.copy{width:31px;height:31px}.cardfoot{padding-top:10px}.picture{border-radius:11px}.bar{margin:19px 0}.info{padding:20px}.filters{margin:20px 0 0;gap:12px;padding-bottom:15px}nav button{font-size:13px;padding:8px 11px}input{max-width:none;width:100%}}
+@media(max-width:600px){header .wrap{padding:13px 0;gap:13px}.brand{font-size:16px;line-height:1.13}.brand img{width:39px;height:39px}.hero{margin-top:18px;min-height:195px;padding:18px}.hero .heroillustration{width:49%;right:0;bottom:0}.hero:after{width:69%;right:-15%;bottom:-72%}.hero .eyebrow{font-size:10px;letter-spacing:1px}h1{font-size:clamp(34px,9.4vw,51px);margin:15px 0}h1 em{display:block}.metrics{display:block;width:50%;font-size:12px}.metrics i{display:none}.metrics span{display:block}.cardfoot .subtle{font-size:11px}.cardfoot h3,.campaign article h3{font-size:16px}.cardfoot{gap:2px}.eyebrow{font-size:10px}.bar .subtle{font-size:12px}.copy{width:26px;height:26px}.copy svg{width:15px}.campaign .copy{width:25px;height:25px}.stack{font-size:10px;padding:2px 6px;top:5px;right:4px}}
+.tools .btn{white-space:nowrap}
+@media(max-width:810px){.viewer{padding-top:49px}#close{top:5px;right:8px;width:35px;height:35px}}
+@media(max-width:600px){nav{gap:3px}nav button{padding:8px 9px}.tools .btn{font-size:12px;padding:9px 12px}.filters{margin-top:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><img src="../brand_assets/app-icon.png" alt="">Smart Family Grocery List</div><div class="tools"><a href="../marketing/captions.md">All captions</a><a class="btn" href="../marketing/content_calendar.csv" download>Calendar ↓</a></div></div></header>
+<main>
+<div class="hero"><div><div class="eyebrow">Instagram &nbsp; / &nbsp; Android prelaunch</div><h1>The grocery <em>edit.</em></h1><div class="metrics"><span>48 graphics</span><i></i><span>33 publications</span><i></i><span>3 carousels</span></div></div><img class="heroillustration" src="../generated_illustrations/market.png" alt=""></div>
+<div class="filters"><nav aria-label="Filter graphics"></nav><input type="search" id="query" placeholder="Search the campaign" aria-label="Search captions and titles"></div>
+<div class="bar"><h2 id="category"></h2><span id="count" class="subtle" aria-live="polite"></span></div>
+<div id="grid"></div>
+<footer>Fictional household data · Prelaunch copy · <a href="../validation_report.json">Validation report</a> · <a href="reels-square.jpg">Square crop proof</a> · <a href="reels-portrait.jpg">Portrait crop proof</a></footer>
+</main>
+<dialog id="modal" aria-labelledby="name">
+<div class="detail"><div class="viewer"><img id="full" alt=""></div>
+<section class="info"><div class="headrow"><span class="eyebrow" id="where"></span><button id="close" aria-label="Close preview">×</button></div>
+<h2 id="name"></h2><div class="labels" id="facts"></div>
+<div class="pager"><button id="prev" aria-label="Previous graphic">←</button><strong id="counter"></strong><button id="next" aria-label="Next graphic">→</button></div>
+<div id="thumbrow"></div>
+<h3 id="copylabel"></h3><p id="caption"></p>
+<div class="actions"><button class="btn" id="copy">Copy caption</button><a id="download" download>Download PNG ↓</a></div>
+<details id="slidecopy"><summary>Individual slide copy</summary><p></p></details>
+<details><summary>Accessibility text</summary><p id="alt"></p><button class="btn" id="copyalt">Copy alt text</button></details>
+</section></div></dialog>
+<div id="feedback" role="status"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>__LOGIC__</script>
+</body></html>

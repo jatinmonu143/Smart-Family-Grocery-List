@@ -1,0 +1,178 @@
+{
+  "identity": {
+    "name": "Smart Family Grocery List",
+    "package": "com.smartfamily.grocerylist",
+    "description": "An Android grocery planner for building household lists, checking off purchases and following a monthly budget, even offline.",
+    "icon": "brand_assets/app-icon.png",
+    "iconSource": "play_store_assets/app_icon/app_icon_512x512.png",
+    "audience": "Households, shared flats and solo shoppers who plan groceries and track spending. English copy with Indian grocery examples.",
+    "platform": "Android",
+    "url": null,
+    "publicationStatus": "coming_soon",
+    "availabilityCheck": "30 December 2026 · Google Play India returned HTTP 404 for the package. No verified public listing.",
+    "features": [
+      "Local household profiles and item assignments",
+      "Multiple grocery lists with quantities, units, estimated and actual prices",
+      "Category-based shopping mode and running total",
+      "Favorites, recent and frequent groceries",
+      "Category management and notices",
+      "Checkout receipts, history and list reuse",
+      "Monthly budgets and threshold alerts",
+      "Expense records and spending reports",
+      "Shopping reminders and calendar",
+      "Offline SQLite storage without account creation",
+      "Optional password-protected backup, restore and CSV transfers",
+      "Text sharing of lists and receipts",
+      "Theme, currency, date and unit settings",
+      "Optional Supabase sync with owner, editor and viewer roles in configured builds only"
+    ]
+  },
+  "detectedName": "Smart Family Grocery List",
+  "detectedPackage": "com.smartfamily.grocerylist",
+  "material3": true,
+  "themeColors": [
+    "#86efac",
+    "#16803c",
+    "#101713",
+    "#f7f9f6",
+    "#18221b",
+    "#ffffff",
+    "#38483c",
+    "#dce5dd",
+    "#f1f5f1",
+    "#17251c",
+    "#b2c2b5",
+    "#526057",
+    "#052e16",
+    "#14532d",
+    "#dcfce7",
+    "#5eead4",
+    "#0f766e",
+    "#134e4a",
+    "#ccfbf1",
+    "#243229",
+    "#eef2ed",
+    "#fca5a5",
+    "#b91c1c",
+    "#c2410c",
+    "#15803d",
+    "#1d4ed8",
+    "#92400e",
+    "#854d0e",
+    "#be185d",
+    "#0369a1",
+    "#0e7490",
+    "#9a3412",
+    "#6d28d9",
+    "#9d174d",
+    "#475569",
+    "#ffedd5",
+    "#dbeafe",
+    "#fef3c7",
+    "#f5e8d8",
+    "#fee2e2",
+    "#fce7f3",
+    "#e0f2fe",
+    "#cffafe",
+    "#ede9fe",
+    "#f1f5f9"
+  ],
+  "iconDominantColors": [
+    "#0e8044",
+    "#ffffff",
+    "#fefefe",
+    "#0f8045"
+  ],
+  "promotionalFonts": {
+    "display": "Bricolage Grotesque",
+    "body": "DM Sans",
+    "accent": "Fraunces",
+    "hindi": "Noto Sans Devanagari",
+    "app": "Android system sans-serif, Material 3"
+  },
+  "iconSHA256": "1d9af99122f25189091d255262ea1e383dbfffe0abc3c9862b0d9a32addca66a",
+  "sources": [
+    "lib/features/dashboard.dart",
+    "lib/features/family.dart",
+    "lib/features/finance.dart",
+    "lib/features/items.dart",
+    "lib/features/lists.dart",
+    "lib/features/reminders.dart",
+    "lib/features/settings.dart"
+  ],
+  "screenEvidence": {
+    "dashboard": {
+      "file": "raw_screenshots/01_dashboard.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "8b79614fd5b8758ec31de596c26326c6344eaf2ebe3bbc599d7422320de48868",
+      "matchesPlayCapture": false
+    },
+    "lists": {
+      "file": "raw_screenshots/02_lists.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "da5869385994ffd145d29b1746d7818eb209890f24754d8012eb4cb0e97003d8",
+      "matchesPlayCapture": true
+    },
+    "shopping": {
+      "file": "raw_screenshots/03_shopping.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "67a7664e4252b4df17cbdf42f191fe82901fc9445871c7f657cd2e1b03f991d3",
+      "matchesPlayCapture": true
+    },
+    "favorites": {
+      "file": "raw_screenshots/04_favorites.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "5076dd05cc6fe245b04f92dd565c53c32588cba6efe3c5e6cdab98744439efe1",
+      "matchesPlayCapture": true
+    },
+    "family": {
+      "file": "raw_screenshots/05_family.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "7bc4646de87bac7a69eb86e4b87f6daf3eae19771f27f1db7abd1e8b5873b2f9",
+      "matchesPlayCapture": true
+    },
+    "budget": {
+      "file": "raw_screenshots/06_budget.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "072eb5f7d9dffc224d34061b6d119ace5137c7465fa1a6167f1f9034338c2cfe",
+      "matchesPlayCapture": true
+    },
+    "reports": {
+      "file": "raw_screenshots/07_reports.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "82cd956e969c76226baa077c01f95d6e95a9e2859ffce84778c8cc0d54a56033",
+      "matchesPlayCapture": true
+    },
+    "reminders": {
+      "file": "raw_screenshots/08_reminders.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "sha256": "30aabf66ae19023c9abb3e719cc6b2b008ee054d2420d4c9d5fc5742e2786430",
+      "matchesPlayCapture": true
+    }
+  },
+  "privacy": "Fictional local fixture only. No real accounts or user devices. Live sync is conditional and excluded from launch promises."
+}

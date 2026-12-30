@@ -1,0 +1,6 @@
+First release of Smart Family Grocery List.
+
+• Offline shopping lists with favourites and family profiles.
+• Shopping mode shows a running total and moves unchecked items to another list at checkout.
+• Monthly grocery budgets, spending alerts and reports.
+• Shopping reminders, receipt history and optional password-protected backups.

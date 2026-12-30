@@ -62,6 +62,7 @@ extension Settings on PageState {
       ], pad: 4),
       section('Data & backup'),
       panel([
+        tile(Icons.privacy_tip_outlined, 'Privacy policy', '/privacy'),
         tile(Icons.cloud_upload_outlined, 'Backup & Restore', '/backup'),
         tile(Icons.swap_vert, 'Import & Export', '/transfer'),
         tile(Icons.help_outline, 'About & Help', '/help'),
@@ -252,7 +253,9 @@ extension Settings on PageState {
           small(b.pref('backup', 'No saved backup yet')),
           gap,
           const Text(
-            'Includes every household, preferences, receipts and reminders. Account tokens are excluded.',
+            'Includes every household, preferences, receipts and reminders. '
+            'It can include member IDs and entries marked deleted. '
+            'Sign-in tokens are excluded. Share only with someone you trust.',
           ),
         ], hero: true),
         field('password', 'Backup password (optional)', secret: true),
@@ -383,6 +386,14 @@ extension Settings on PageState {
       tile(Icons.backup_outlined, 'Full backup or restore', '/backup'),
     ]);
   }
+
+  Widget privacy() => frame('Privacy policy', [
+    for (final (isHeading, text) in privacyText)
+      if (isHeading)
+        Semantics(header: true, child: heading(text, 20))
+      else
+        SelectableText(text, style: const TextStyle(height: 1.5)),
+  ]);
 
   Widget help() => frame('About & Help', [
     graphic('brand', 112),

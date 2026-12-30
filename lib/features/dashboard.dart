@@ -100,6 +100,7 @@ extension Dashboard on PageState {
         'No account required. Your grocery data stays available offline.',
         textAlign: TextAlign.center,
       ),
+      link('Privacy policy', () => push('/privacy')),
       gap,
       field('name', 'Display name'),
       field('house', 'Household name'),

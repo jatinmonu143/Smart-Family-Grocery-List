@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart Family Grocery List · Store graphics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132f26;background:#f7f9f6;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.035em}a{color:#086049;font-weight:600;text-underline-offset:4px}button,a{touch-action:manipulation}
+button{font:inherit;cursor:pointer;color:inherit;border:0;background:none;padding:0}button:focus-visible,a:focus-visible{outline:3px solid #df7b21;outline-offset:3px}
+.wrap{width:min(1250px,92%);margin:auto}header{background:white;border-bottom:1px solid #dbe4dd}
+.row,header .wrap,.brand,.actions,nav,.meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.row,header .wrap,.meta{justify-content:space-between}
+header .wrap{padding:18px 0}.brand{font-weight:700;letter-spacing:-.025em;font-size:17px}.brand img{width:41px;border-radius:11px}
+.actions{font-size:14px;gap:22px}main{padding:38px 0 65px}h1{font-size:clamp(34px,4.2vw,56px)}
+.lead{color:#496056;margin:8px 0 22px;font-size:16px}
+.pass{display:inline-flex;align-items:center;gap:6px;background:#e0f5e3;color:#145936;font-weight:650;font-size:13px;padding:6px 13px;border-radius:22px;white-space:nowrap}
+nav{gap:5px;padding:5px;background:#e8eee8;width:fit-content;border-radius:15px}
+nav button{font-size:14px;font-weight:600;padding:9px 15px;border-radius:11px}
+nav button[aria-pressed=true]{background:#09593d;color:white}
+section{margin-top:36px}.intro{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:16px}
+h2{font-size:26px}.muted,.meta,small{color:#566b60;font-size:13px;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.grid.identity{grid-template-columns:1fr 2.048fr}
+article{min-width:0;background:white;border:1px solid #d8e4da;border-radius:19px;overflow:hidden;box-shadow:0 3px 6px #052a1410}
+article button{width:100%;display:block;position:relative;cursor:zoom-in}article button:focus-visible{outline-offset:-4px}
+article img{width:100%;height:auto;display:block}article .detail{padding:15px 16px 17px;border-top:1px solid #edf1ec}
+h3{font-size:18px;font-weight:650}.meta{gap:5px;margin-top:7px;font-size:13px;font-variant-numeric:tabular-nums}.ok{color:#0c6949;font-weight:650}
+article button::after{content:'↗';position:absolute;right:10px;top:10px;display:grid;place-items:center;background:white;color:#074e39;border-radius:50%;font-size:24px;width:40px;height:40px;opacity:0;transition:.2s}
+article button:hover::after,article button:focus-visible::after{opacity:1}
+footer{border-top:1px solid #dce6dd;margin-top:44px;padding-top:22px;color:#4e685c}
+dialog{width:min(1100px,95vw);max-height:96dvh;padding:0;border:0;border-radius:22px;color:inherit;background:white}
+dialog::backdrop{background:#061a13cc;backdrop-filter:blur(6px)}.viewer{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,35%);align-items:center}
+#stage{display:grid;place-items:center;background:#edf2ec;padding:22px;min-height:470px}#large{display:block;max-height:85dvh;max-width:100%;object-fit:contain;box-shadow:0 8px 24px #052a1414}
+aside{padding:26px}aside h2{margin:24px 0 6px;font-size:30px}aside h3{margin:24px 0 8px;font-size:15px}
+#caption{color:#41594e}#path{overflow-wrap:anywhere;font:12px/1.5 ui-monospace,monospace;color:#526959;margin:15px 0}
+.control{font-weight:600;display:inline-block;font-size:14px;padding:9px 13px;background:#e8f0e8;border-radius:10px;text-decoration:none}
+#full{background:#09593d;color:white}#close{float:right;margin:-7px 0 12px 10px}aside .row{margin-top:23px}
+#compare{margin-top:12px}#compare[hidden]{display:none}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.actions{gap:14px}.meta{font-size:12px}.wrap{width:94%}}
+@media(max-width:720px){header .wrap{padding:14px 0}.wrap{width:92%}.brand{font-size:16px}.actions{font-size:13px}.lead{font-size:14px}.grid,.grid.identity{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.identity article{grid-column:span 2}.identity article:first-child{display:flex;align-items:center}.identity article:first-child button{width:35%}.identity article:first-child .detail{border:0}article .detail{padding:12px}h2{font-size:22px}h3{font-size:16px}.meta{justify-content:start;column-gap:9px}main{padding-top:26px}nav button{padding:8px 11px;font-size:13px}.viewer{display:flex;flex-direction:column}#stage{width:100%;min-height:0;padding:15px}#large{max-height:44dvh}aside{width:100%;padding:12px 16px}#caption{font-size:14px}#path{margin:8px 0}#compare{margin-top:0}aside br{display:none}aside .control{font-size:13px;padding:8px 10px}aside h2{font-size:22px;margin-top:0}aside h3,aside .row{margin-top:14px}#close{margin:0}section{margin-top:28px}.pass{font-size:12px}}
+@media(max-width:350px){.grid{grid-template-columns:1fr}.grid.identity{display:block}.identity article{margin-bottom:12px}}
+#stage.paired{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#peer{max-width:100%;max-height:85dvh;object-fit:contain}
+@media(max-width:720px){#stage.paired{padding:10px;gap:7px}#peer{max-height:44dvh}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand"><img src="../app_icon/app_icon_512x512.png" alt="">Smart Family Grocery List</div>
+<div class="actions"><a href="../alt_text.json">Alt text</a><a href="../validation_report.json">Validation report</a></div></div></header>
+<main class="wrap">
+<div class="row"><h1>Google Play graphics</h1><span class="pass" id="total"></span></div>
+<p class="lead">26 files for upload and 8 original phone captures. Select an image to inspect it at full size.</p>
+<nav aria-label="Filter graphics"></nav><div id="grid"></div>
+<footer>Only the branded phone images, tablet screenshots, icon and feature graphic go into the listing. The original phone captures are for review. <a href="../README.md">Read the setup guide</a></footer>
+</main>
+<dialog id="modal" aria-labelledby="name"><div class="viewer">
+<div id="stage"><img id="large" alt=""><img id="peer" alt="" hidden></div><aside>
+<button id="close" class="control">Close</button><p class="muted" id="type"></p><h2 id="name"></h2>
+<p id="spec" class="muted"></p><p id="path"></p>
+<a id="full" class="control" target="_blank" rel="noopener">Open PNG ↗</a><br>
+<button class="control" id="compare"></button>
+<h3>Accessibility text</h3><p id="caption"></p>
+<div class="row"><button id="prev" class="control">← Previous</button><span class="muted" id="pos"></span><button class="control" id="next">Next →</button></div>
+</aside></div></dialog>
+<script>
+const report=__REPORT__;
+const get=id=>document.getElementById(id);
+const groups=[
+ ['identity','Brand assets','Store icon and feature graphic'],
+ ['phone','Phone','Promotional screenshots in upload order'],
+ ['7_inch','7-inch tablet','Nexus 7 · Original captures'],
+ ['10_inch','10-inch tablet','Nexus 10 · Original captures'],
+ ['raw','Originals','Phone captures before artwork was added']
+];
+const images=report.images;
+get('total').textContent='✓ '+report.passed+' of '+report.total+' PNGs passed';
+const cat=i=>['icon','feature'].includes(i.type)?'identity':i.type;
+const size=i=>i.width+' × '+i.height+' · '+Math.ceil(i.bytes/1024)+' KB';
+const label=i=>groups.find(g=>g[0]==cat(i))[1];
+let current, shown=images;
+function node(tag,parent,text,cls){const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;parent.append(n);return n}
+function show(kind){
+  get('grid').replaceChildren();
+  document.querySelectorAll('nav button').forEach(btn=>btn.setAttribute('aria-pressed',String(kind===btn.dataset.id)));
+  shown=[];
+  for(const [id,title,hint] of groups){
+    if(kind!='all'&&kind!=id)continue;
+    const section=node('section',get('grid')); const intro=node('div',section,'','intro');
+    node('h2',intro,title);node('span',intro,hint,'muted');
+    const gallery=node('div',section,'','grid '+id);
+    for(const item of images.filter(i=>cat(i)==id)){
+      shown.push(item);
+      const card=node('article',gallery),button=node('button',card);
+      const img=node('img',button);img.alt=item.alt;img.width=item.width;img.height=item.height;img.src='../'+item.path;
+      const detail=node('div',card,'','detail');node('h3',detail,item.name);
+      const meta=node('div',detail,'','meta');node('span',meta,size(item));node('span',meta,'✓ Passed','ok');
+      button.onclick=()=>preview(item);
+    }
+  }
+}
+function preview(i){
+  current=i;get('stage').classList.remove('paired');get('peer').hidden=true;
+  get('large').src='../'+i.path;get('large').alt=i.alt;
+  get('type').textContent=label(i);get('name').textContent=i.name;
+  get('spec').textContent=size(i)+' · '+i.mode+' · Passed';
+  get('path').textContent=i.path;get('caption').textContent=i.alt;
+  get('full').href='../'+i.path;
+  get('compare').hidden=!['phone','raw'].includes(i.type);
+  get('compare').textContent=i.type==='phone'?'Compare original':'View promotional image';
+  const button=get('compare'),labelBefore=button.textContent;
+  button.onclick=()=>{
+    const other=images.find(x=>x.source===i.path||x.path===i.source);
+    const paired=get('stage').classList.toggle('paired');
+    get('peer').hidden=!paired;get('peer').src='../'+other.path;get('peer').alt=other.alt;
+    button.textContent=paired?'Single view':labelBefore;
+  };
+  get('pos').textContent=shown.includes(i)?(shown.indexOf(i)+1)+' / '+shown.length:'Comparison';
+  if(!get('modal').open)get('modal').showModal();
+}
+function step(d){
+  const start=shown.includes(current)?current:shown.find(x=>x.path===current.source||x.source===current.path);
+  preview(shown[(shown.indexOf(start)+d+shown.length)%shown.length])
+}
+get('close').onclick=()=>get('modal').close();
+get('prev').onclick=()=>step(-1);get('next').onclick=()=>step(1);
+get('modal').onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+for(const [id,title] of [['all','All'],...groups]){
+  const b=node('button',document.querySelector('nav'),title);b.dataset.id=id;b.onclick=()=>show(id);
+}
+show('all');
+</script></body></html>

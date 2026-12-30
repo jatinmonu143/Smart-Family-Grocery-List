@@ -1,0 +1,338 @@
+{
+  "feed_posts/01_app_launch.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "feed_posts/02_app_introduction.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryPlanning",
+    "#HouseholdTips",
+    "#ShoppingList"
+  ],
+  "feed_posts/03_feature_highlight.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "feed_posts/04_monthly_budget.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryBudget",
+    "#HouseholdBudget",
+    "#BudgetPlanning"
+  ],
+  "feed_posts/05_quick_add.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#QuickAdd",
+    "#WeeklyEssentials",
+    "#ShoppingTips"
+  ],
+  "feed_posts/06_problem_solution.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#ShoppingReminder",
+    "#WeeklyRoutine",
+    "#GroceryRun"
+  ],
+  "feed_posts/07_five_benefits.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryPlanning",
+    "#HouseholdTips",
+    "#ShoppingList"
+  ],
+  "feed_posts/08_how_it_works.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryList",
+    "#MealPlanning",
+    "#WeeklyShop"
+  ],
+  "feed_posts/09_dashboard.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidDesign",
+    "#AppPreview",
+    "#GroceryPlanner"
+  ],
+  "feed_posts/10_ui_showcase.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidDesign",
+    "#AppPreview",
+    "#GroceryPlanner"
+  ],
+  "feed_posts/11_daily_life.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#MarketDay",
+    "#FamilyMeals",
+    "#GroceryShopping"
+  ],
+  "feed_posts/12_convenience.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryList",
+    "#MealPlanning",
+    "#WeeklyShop"
+  ],
+  "feed_posts/13_offline_privacy.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#OfflineApps",
+    "#AndroidTips",
+    "#GroceryList"
+  ],
+  "feed_posts/14_android_preview.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "feed_posts/15_download_preview.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "square_posts/01_app_introduction.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryPlanning",
+    "#HouseholdTips",
+    "#ShoppingList"
+  ],
+  "square_posts/02_key_feature.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "square_posts/03_benefits.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#FamilyShopping",
+    "#SharedChores",
+    "#FamilyLife"
+  ],
+  "square_posts/04_app_launch.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "square_posts/05_download_promotion.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "carousels/discover_app/01_hook.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryPlanning",
+    "#HouseholdTips",
+    "#ShoppingList"
+  ],
+  "carousels/discover_app/02_problem.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#MarketDay",
+    "#FamilyMeals",
+    "#GroceryShopping"
+  ],
+  "carousels/discover_app/03_solution.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryList",
+    "#MealPlanning",
+    "#WeeklyShop"
+  ],
+  "carousels/discover_app/04_features.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "carousels/discover_app/05_benefits.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#ExpenseTracker",
+    "#GroceryBudget",
+    "#HouseholdSpending"
+  ],
+  "carousels/discover_app/06_cta.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "carousels/how_it_works/01_intro.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryList",
+    "#MealPlanning",
+    "#WeeklyShop"
+  ],
+  "carousels/how_it_works/02_getting_started.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#FamilyShopping",
+    "#SharedChores",
+    "#FamilyLife"
+  ],
+  "carousels/how_it_works/03_primary_action.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#QuickAdd",
+    "#WeeklyEssentials",
+    "#ShoppingTips"
+  ],
+  "carousels/how_it_works/04_secondary_action.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "carousels/how_it_works/05_results.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#ExpenseTracker",
+    "#GroceryBudget",
+    "#HouseholdSpending"
+  ],
+  "carousels/how_it_works/06_cta.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "carousels/why_you_need_it/01_hook.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#MarketDay",
+    "#FamilyMeals",
+    "#GroceryShopping"
+  ],
+  "carousels/why_you_need_it/02_benefit_01.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#QuickAdd",
+    "#WeeklyEssentials",
+    "#ShoppingTips"
+  ],
+  "carousels/why_you_need_it/03_benefit_02.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#FamilyShopping",
+    "#SharedChores",
+    "#FamilyLife"
+  ],
+  "carousels/why_you_need_it/04_benefit_03.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryBudget",
+    "#HouseholdBudget",
+    "#BudgetPlanning"
+  ],
+  "carousels/why_you_need_it/05_benefit_04.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#OfflineApps",
+    "#AndroidTips",
+    "#GroceryList"
+  ],
+  "carousels/why_you_need_it/06_cta.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "stories/01_app_launch.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "stories/02_feature_spotlight.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "stories/03_problem_solution.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#ShoppingReminder",
+    "#WeeklyRoutine",
+    "#GroceryRun"
+  ],
+  "stories/04_benefits.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#QuickAdd",
+    "#WeeklyEssentials",
+    "#ShoppingTips"
+  ],
+  "stories/05_download_preview.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidApps",
+    "#ComingSoon",
+    "#GroceryPlanner"
+  ],
+  "reel_covers/01_app_tour.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#AndroidDesign",
+    "#AppPreview",
+    "#GroceryPlanner"
+  ],
+  "reel_covers/02_shopping_mode.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryShopping",
+    "#ShoppingTips",
+    "#SupermarketRun"
+  ],
+  "reel_covers/03_monthly_budget.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#GroceryBudget",
+    "#HouseholdBudget",
+    "#BudgetPlanning"
+  ],
+  "reel_covers/04_quick_add.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#QuickAdd",
+    "#WeeklyEssentials",
+    "#ShoppingTips"
+  ],
+  "reel_covers/05_offline_shopping.png": [
+    "#SmartFamilyGroceryList",
+    "#GroceryShoppingIndia",
+    "#OfflineApps",
+    "#AndroidTips",
+    "#GroceryList"
+  ]
+}

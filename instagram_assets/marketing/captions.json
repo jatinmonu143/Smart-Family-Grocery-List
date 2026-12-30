@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "F01",
+    "folder": "feed_posts",
+    "file": "01_app_launch.png",
+    "title": "Android launch preview",
+    "layout": "scene",
+    "theme": "pine",
+    "screens": [],
+    "art": [
+      "cart"
+    ],
+    "headline": "A fresh take on|grocery day.",
+    "support": "Plan the list. Check the prices. Track the bill.",
+    "cta": "Follow for launch day",
+    "caption": "🛒 What if your weekly list could also tell you what the trip might cost? Smart Family Grocery List brings planning and spending together. Coming soon to Android.",
+    "topic": "launch",
+    "group": "F01",
+    "order": 1,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/01_app_launch.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. A fresh take on grocery day. Plan the list. Check the prices. Track the bill. Illustration of a shopping cart full of fresh groceries. Follow for launch day.",
+    "copy": "🛒 What if your weekly list could also tell you what the trip might cost? Smart Family Grocery List brings planning and spending together. Coming soon to Android.\n\nFollow for launch day.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "🛒 What if your weekly list could also tell you what the trip might cost? Smart Family Grocery List brings planning and spending together. Coming soon to Android.\n\nFollow for launch day.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "F02",
+    "folder": "feed_posts",
+    "file": "02_app_introduction.png",
+    "title": "Meet your grocery planner",
+    "layout": "duo",
+    "theme": "cream",
+    "screens": [
+      "lists",
+      "budget"
+    ],
+    "art": [
+      "tomato",
+      "carrots"
+    ],
+    "headline": "From shopping list|to monthly budget.",
+    "support": "Plan each trip and see what you have left to spend.",
+    "cta": "Share this first look",
+    "caption": "Two quick checks before you leave home. What do we need, and how much is left this month? Keep both answers handy in Smart Family Grocery List.",
+    "topic": "intro",
+    "group": "F02",
+    "order": 6,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/02_app_introduction.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryPlanning",
+      "#HouseholdTips",
+      "#ShoppingList"
+    ],
+    "alt": "Smart Family Grocery List. From shopping list to monthly budget. Plan each trip and see what you have left to spend. Android screens showing separate shopping lists with progress and estimates and the monthly limit, spending and remaining amount. Share this first look.",
+    "copy": "Two quick checks before you leave home. What do we need, and how much is left this month? Keep both answers handy in Smart Family Grocery List.\n\nShare this first look.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList",
+    "postCopy": "Two quick checks before you leave home. What do we need, and how much is left this month? Keep both answers handy in Smart Family Grocery List.\n\nShare this first look.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList"
+  },
+  {
+    "id": "F03",
+    "folder": "feed_posts",
+    "file": "03_feature_highlight.png",
+    "title": "Shopping mode",
+    "layout": "side",
+    "theme": "mint",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "basket"
+    ],
+    "headline": "Tick it off|as you|shop.",
+    "support": "See what’s left and watch the total change as you fill your basket.",
+    "cta": "Save this tip",
+    "caption": "🥕 Six items in the basket, eight to go. Shopping mode groups groceries by category and keeps a running total as you check them off.",
+    "topic": "shop",
+    "group": "F03",
+    "order": 7,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/03_feature_highlight.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. Tick it off as you shop. See what’s left and watch the total change as you fill your basket. Android screen showing the shopping view with items grouped by category and a running total. Save this tip.",
+    "copy": "🥕 Six items in the basket, eight to go. Shopping mode groups groceries by category and keeps a running total as you check them off.\n\nSave this tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "🥕 Six items in the basket, eight to go. Shopping mode groups groceries by category and keeps a running total as you check them off.\n\nSave this tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun"
+  },
+  {
+    "id": "F04",
+    "folder": "feed_posts",
+    "file": "04_monthly_budget.png",
+    "title": "Monthly grocery budget",
+    "layout": "stage",
+    "theme": "teal",
+    "screens": [
+      "budget"
+    ],
+    "art": [
+      "pear",
+      "orange"
+    ],
+    "headline": "How much is|left this month?",
+    "support": "Set a limit and see what’s left after each saved expense.",
+    "cta": "Share with your shopping partner",
+    "caption": "The list for your next trip is still a plan. Only saved expenses count toward your monthly budget, so you can price out the weekend shop before you spend.",
+    "topic": "money",
+    "group": "F04",
+    "order": 9,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/04_monthly_budget.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryBudget",
+      "#HouseholdBudget",
+      "#BudgetPlanning"
+    ],
+    "alt": "Smart Family Grocery List. How much is left this month? Set a limit and see what’s left after each saved expense. Android screen showing the monthly limit, spending and remaining amount. Share with your shopping partner.",
+    "copy": "The list for your next trip is still a plan. Only saved expenses count toward your monthly budget, so you can price out the weekend shop before you spend.\n\nShare with your shopping partner.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryBudget #HouseholdBudget #BudgetPlanning",
+    "postCopy": "The list for your next trip is still a plan. Only saved expenses count toward your monthly budget, so you can price out the weekend shop before you spend.\n\nShare with your shopping partner.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryBudget #HouseholdBudget #BudgetPlanning"
+  },
+  {
+    "id": "F05",
+    "folder": "feed_posts",
+    "file": "05_quick_add.png",
+    "title": "Quick Add and favorites",
+    "layout": "sideR",
+    "theme": "butter",
+    "screens": [
+      "favorites"
+    ],
+    "art": [
+      "bananas"
+    ],
+    "headline": "Milk. Eggs.|The usual.",
+    "support": "Add your regulars from Favorites instead of typing them again.",
+    "cta": "Tag your breakfast buddy",
+    "caption": "🍌 Some things make the list every single week. Star your go-to groceries, then add them back from Quick Add when it’s time to restock.",
+    "topic": "fast",
+    "group": "F05",
+    "order": 11,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/05_quick_add.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#QuickAdd",
+      "#WeeklyEssentials",
+      "#ShoppingTips"
+    ],
+    "alt": "Smart Family Grocery List. Milk. Eggs. The usual. Add your regulars from Favorites instead of typing them again. Android screen showing Quick Add with starred groceries and quantities. Tag your breakfast buddy.",
+    "copy": "🍌 Some things make the list every single week. Star your go-to groceries, then add them back from Quick Add when it’s time to restock.\n\nTag your breakfast buddy.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips",
+    "postCopy": "🍌 Some things make the list every single week. Star your go-to groceries, then add them back from Quick Add when it’s time to restock.\n\nTag your breakfast buddy.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips"
+  },
+  {
+    "id": "F06",
+    "folder": "feed_posts",
+    "file": "06_problem_solution.png",
+    "title": "A reminder for the essentials",
+    "layout": "problem",
+    "theme": "peach",
+    "screens": [
+      "reminders"
+    ],
+    "art": [
+      "milk",
+      "bread"
+    ],
+    "headline": "“Did we get|the milk?”",
+    "support": "Set a shopping reminder before the carton runs out.",
+    "cta": "Send this to the milk shopper",
+    "caption": "🥛 You remember the milk just as you turn the key in the front door. A repeating reminder can give tomorrow’s shopping trip a better start.",
+    "topic": "remind",
+    "group": "F06",
+    "order": 13,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/06_problem_solution.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#ShoppingReminder",
+      "#WeeklyRoutine",
+      "#GroceryRun"
+    ],
+    "alt": "Smart Family Grocery List. “Did we get the milk?” Set a shopping reminder before the carton runs out. Android screen showing planned grocery trips and scheduled reminders. Send this to the milk shopper.",
+    "copy": "🥛 You remember the milk just as you turn the key in the front door. A repeating reminder can give tomorrow’s shopping trip a better start.\n\nSend this to the milk shopper.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ShoppingReminder #WeeklyRoutine #GroceryRun",
+    "postCopy": "🥛 You remember the milk just as you turn the key in the front door. A repeating reminder can give tomorrow’s shopping trip a better start.\n\nSend this to the milk shopper.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ShoppingReminder #WeeklyRoutine #GroceryRun"
+  },
+  {
+    "id": "F07",
+    "folder": "feed_posts",
+    "file": "07_five_benefits.png",
+    "title": "Five useful grocery habits",
+    "layout": "receipt",
+    "theme": "pine",
+    "screens": [],
+    "art": [
+      "tomato",
+      "bread"
+    ],
+    "headline": "Five ways to|shop smarter.",
+    "support": "A little planning before the next grocery run.",
+    "cta": "Save the checklist",
+    "caption": "A calmer grocery run starts with a few repeatable habits. Pick one from this list and try it on your next trip.",
+    "topic": "intro",
+    "points": [
+      "Make a list for each shop",
+      "Reuse your favorite items",
+      "Assign items to family",
+      "Check prices as you shop",
+      "Review monthly spending"
+    ],
+    "group": "F07",
+    "order": 16,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/07_five_benefits.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryPlanning",
+      "#HouseholdTips",
+      "#ShoppingList"
+    ],
+    "alt": "Smart Family Grocery List. Five ways to shop smarter. A little planning before the next grocery run. Make a list for each shop. Reuse your favorite items. Assign items to family. Check prices as you shop. Review monthly spending. Illustration of a bright red tomato, a loaf of bread. Save the checklist.",
+    "copy": "A calmer grocery run starts with a few repeatable habits. Pick one from this list and try it on your next trip.\n\nSave the checklist.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList",
+    "postCopy": "A calmer grocery run starts with a few repeatable habits. Pick one from this list and try it on your next trip.\n\nSave the checklist.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList"
+  },
+  {
+    "id": "F08",
+    "folder": "feed_posts",
+    "file": "08_how_it_works.png",
+    "title": "A three-step shopping routine",
+    "layout": "steps",
+    "theme": "sky",
+    "screens": [],
+    "art": [
+      "bag",
+      "orange"
+    ],
+    "headline": "Plan it. Shop it.|Log it.",
+    "support": "From the first item to a saved expense.",
+    "cta": "Save these three steps",
+    "caption": "✍️ Enter quantities and prices at home. Update the list as you shop. At checkout, confirm the final amount so it appears in your history.",
+    "topic": "list",
+    "points": [
+      "List items and prices",
+      "Check items off in the shop",
+      "Confirm what you paid"
+    ],
+    "group": "F08",
+    "order": 18,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/08_how_it_works.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryList",
+      "#MealPlanning",
+      "#WeeklyShop"
+    ],
+    "alt": "Smart Family Grocery List. Plan it. Shop it. Log it. From the first item to a saved expense. List items and prices. Check items off in the shop. Confirm what you paid. Illustration of a striped market bag, a sliced orange. Save these three steps.",
+    "copy": "✍️ Enter quantities and prices at home. Update the list as you shop. At checkout, confirm the final amount so it appears in your history.\n\nSave these three steps.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop",
+    "postCopy": "✍️ Enter quantities and prices at home. Update the list as you shop. At checkout, confirm the final amount so it appears in your history.\n\nSave these three steps.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop"
+  },
+  {
+    "id": "F09",
+    "folder": "feed_posts",
+    "file": "09_dashboard.png",
+    "title": "Home dashboard",
+    "layout": "stage",
+    "theme": "lemon",
+    "screens": [
+      "dashboard"
+    ],
+    "art": [
+      "orange",
+      "tomato"
+    ],
+    "headline": "Before you|leave home.",
+    "support": "Check active lists and your grocery budget in one place.",
+    "cta": "Save this first look",
+    "caption": "Asha’s demo household has a few lists on the go. One look at Home shows what’s waiting to be bought and how much is left in the budget.",
+    "topic": "ui",
+    "group": "F09",
+    "order": 20,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/09_dashboard.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidDesign",
+      "#AppPreview",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Before you leave home. Check active lists and your grocery budget in one place. Android screen showing the home dashboard with a monthly budget and active lists. Save this first look.",
+    "copy": "Asha’s demo household has a few lists on the go. One look at Home shows what’s waiting to be bought and how much is left in the budget.\n\nSave this first look.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner",
+    "postCopy": "Asha’s demo household has a few lists on the go. One look at Home shows what’s waiting to be bought and how much is left in the budget.\n\nSave this first look.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner"
+  },
+  {
+    "id": "F10",
+    "folder": "feed_posts",
+    "file": "10_ui_showcase.png",
+    "title": "A closer look at the app",
+    "layout": "duo",
+    "theme": "pine",
+    "screens": [
+      "favorites",
+      "shopping"
+    ],
+    "art": [
+      "carrots",
+      "tomato"
+    ],
+    "headline": "Pick your staples.|See your progress.",
+    "support": "A closer look at Quick Add and shopping mode.",
+    "cta": "Save this app preview",
+    "caption": "Start with a favorite, finish with a checkmark. Here’s a look at the two screens you might use most on a Saturday morning.",
+    "topic": "ui",
+    "group": "F10",
+    "order": 21,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/10_ui_showcase.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidDesign",
+      "#AppPreview",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Pick your staples. See your progress. A closer look at Quick Add and shopping mode. Android screens showing Quick Add with starred groceries and quantities and the shopping view with items grouped by category and a running total. Save this app preview.",
+    "copy": "Start with a favorite, finish with a checkmark. Here’s a look at the two screens you might use most on a Saturday morning.\n\nSave this app preview.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner",
+    "postCopy": "Start with a favorite, finish with a checkmark. Here’s a look at the two screens you might use most on a Saturday morning.\n\nSave this app preview.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner"
+  },
+  {
+    "id": "F11",
+    "folder": "feed_posts",
+    "file": "11_daily_life.png",
+    "title": "One household, different errands",
+    "layout": "scene",
+    "theme": "cream",
+    "screens": [],
+    "art": [
+      "market"
+    ],
+    "headline": "You grab fruit.|I’ll get the bread.",
+    "support": "Assign items to family profiles and share a text copy.",
+    "cta": "Tag your shopping partner",
+    "caption": "🍊 The fruit stall is on your way home and the bakery is on theirs. Assign the items to family profiles on your phone, then send a copy of the list.",
+    "topic": "life",
+    "group": "F11",
+    "order": 23,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/11_daily_life.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#MarketDay",
+      "#FamilyMeals",
+      "#GroceryShopping"
+    ],
+    "alt": "Smart Family Grocery List. You grab fruit. I’ll get the bread. Assign items to family profiles and share a text copy. Illustration of two shoppers choosing tomatoes and checking a phone at the market. Tag your shopping partner.",
+    "copy": "🍊 The fruit stall is on your way home and the bakery is on theirs. Assign the items to family profiles on your phone, then send a copy of the list.\n\nTag your shopping partner.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping",
+    "postCopy": "🍊 The fruit stall is on your way home and the bakery is on theirs. Assign the items to family profiles on your phone, then send a copy of the list.\n\nTag your shopping partner.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping"
+  },
+  {
+    "id": "F12",
+    "folder": "feed_posts",
+    "file": "12_convenience.png",
+    "title": "A list for each shop",
+    "layout": "side",
+    "theme": "peach",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "bread"
+    ],
+    "headline": "One shop.|One list.",
+    "support": "Keep the kirana run separate from Sunday brunch.",
+    "cta": "Save this idea",
+    "caption": "Rice and dal for the pantry. Fruit and bread for Sunday. Give each trip a separate list so you can see its progress and estimate at a glance.",
+    "topic": "list",
+    "group": "F12",
+    "order": 26,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/12_convenience.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryList",
+      "#MealPlanning",
+      "#WeeklyShop"
+    ],
+    "alt": "Smart Family Grocery List. One shop. One list. Keep the kirana run separate from Sunday brunch. Android screen showing separate shopping lists with progress and estimates. Save this idea.",
+    "copy": "Rice and dal for the pantry. Fruit and bread for Sunday. Give each trip a separate list so you can see its progress and estimate at a glance.\n\nSave this idea.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop",
+    "postCopy": "Rice and dal for the pantry. Fruit and bread for Sunday. Give each trip a separate list so you can see its progress and estimate at a glance.\n\nSave this idea.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop"
+  },
+  {
+    "id": "F13",
+    "folder": "feed_posts",
+    "file": "13_offline_privacy.png",
+    "title": "Offline shopping without an account",
+    "layout": "sideR",
+    "theme": "mint",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "orange"
+    ],
+    "headline": "No signal?|Still on|the list.",
+    "support": "Use local lists offline without creating an account.",
+    "cta": "Share this offline tip",
+    "caption": "📵 A patchy connection in the supermarket doesn’t stop a local grocery list. Check items off offline, with no sign-in required. If you choose family sync in a supported build, linked changes can upload when you reconnect.",
+    "topic": "offline",
+    "group": "F13",
+    "order": 27,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/13_offline_privacy.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#OfflineApps",
+      "#AndroidTips",
+      "#GroceryList"
+    ],
+    "alt": "Smart Family Grocery List. No signal? Still on the list. Use local lists offline without creating an account. Android screen showing the shopping view with items grouped by category and a running total. Share this offline tip.",
+    "copy": "📵 A patchy connection in the supermarket doesn’t stop a local grocery list. Check items off offline, with no sign-in required. If you choose family sync in a supported build, linked changes can upload when you reconnect.\n\nShare this offline tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #OfflineApps #AndroidTips #GroceryList",
+    "postCopy": "📵 A patchy connection in the supermarket doesn’t stop a local grocery list. Check items off offline, with no sign-in required. If you choose family sync in a supported build, linked changes can upload when you reconnect.\n\nShare this offline tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #OfflineApps #AndroidTips #GroceryList"
+  },
+  {
+    "id": "F14",
+    "folder": "feed_posts",
+    "file": "14_android_preview.png",
+    "title": "Google Play prelaunch announcement",
+    "layout": "stage",
+    "theme": "butter",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "basket",
+      "pear"
+    ],
+    "headline": "Coming soon|to Android.",
+    "support": "A place for your grocery lists, receipts and budget.",
+    "cta": "Follow for the launch update",
+    "caption": "📱 Getting ready for our Android launch. We’ll share the Google Play link once it’s live. What’s the first grocery you’d add?",
+    "topic": "launch",
+    "group": "F14",
+    "order": 29,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/14_android_preview.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Coming soon to Android. A place for your grocery lists, receipts and budget. Android screen showing separate shopping lists with progress and estimates. Follow for the launch update.",
+    "copy": "📱 Getting ready for our Android launch. We’ll share the Google Play link once it’s live. What’s the first grocery you’d add?\n\nFollow for the launch update.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "📱 Getting ready for our Android launch. We’ll share the Google Play link once it’s live. What’s the first grocery you’d add?\n\nFollow for the launch update.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "F15",
+    "folder": "feed_posts",
+    "file": "15_download_preview.png",
+    "title": "Follow for the download link",
+    "layout": "promo",
+    "theme": "mint",
+    "screens": [],
+    "art": [
+      "orange",
+      "tomato",
+      "basket",
+      "bread"
+    ],
+    "headline": "Your next shop|starts here.",
+    "support": "Smart Family Grocery List is coming soon to Android.",
+    "cta": "Follow for the download link",
+    "caption": "From the first pantry check to the final bill, keep your grocery trip together. Follow along for the official download link when the app launches.",
+    "topic": "launch",
+    "group": "F15",
+    "order": 33,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1350,
+    "path": "feed_posts/15_download_preview.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Your next shop starts here. Smart Family Grocery List is coming soon to Android. The app icon surrounded by an orange, a tomato, a grocery basket and bread. Follow for the download link.",
+    "copy": "From the first pantry check to the final bill, keep your grocery trip together. Follow along for the official download link when the app launches.\n\nFollow for the download link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "From the first pantry check to the final bill, keep your grocery trip together. Follow along for the official download link when the app launches.\n\nFollow for the download link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "S01",
+    "folder": "square_posts",
+    "file": "01_app_introduction.png",
+    "title": "Meet Smart Family Grocery List",
+    "layout": "side",
+    "theme": "lemon",
+    "screens": [
+      "dashboard"
+    ],
+    "art": [
+      "basket"
+    ],
+    "headline": "Meet your|grocery|planner.",
+    "support": "Lists and budgets in one Android app.",
+    "cta": "Follow for updates",
+    "caption": "🧺 Before heading out, take a look at what’s left on the list and what’s left in the budget. Here’s your first peek at Home.",
+    "topic": "intro",
+    "group": "S01",
+    "order": 2,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1080,
+    "path": "square_posts/01_app_introduction.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryPlanning",
+      "#HouseholdTips",
+      "#ShoppingList"
+    ],
+    "alt": "Smart Family Grocery List. Meet your grocery planner. Lists and budgets in one Android app. Android screen showing the home dashboard with a monthly budget and active lists. Follow for updates.",
+    "copy": "🧺 Before heading out, take a look at what’s left on the list and what’s left in the budget. Here’s your first peek at Home.\n\nFollow for updates.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList",
+    "postCopy": "🧺 Before heading out, take a look at what’s left on the list and what’s left in the budget. Here’s your first peek at Home.\n\nFollow for updates.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList"
+  },
+  {
+    "id": "S02",
+    "folder": "square_posts",
+    "file": "02_key_feature.png",
+    "title": "Plan by grocery category",
+    "layout": "sideR",
+    "theme": "pine",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "carrots"
+    ],
+    "headline": "Fruit first.|Veg next.",
+    "support": "Shop by category and tick off each find.",
+    "cta": "Save this shopping tip",
+    "caption": "Walk past the produce section once. See the fruit and veg on your list together, with the quantities you need.",
+    "topic": "shop",
+    "group": "S02",
+    "order": 10,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1080,
+    "path": "square_posts/02_key_feature.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. Fruit first. Veg next. Shop by category and tick off each find. Android screen showing the shopping view with items grouped by category and a running total. Save this shopping tip.",
+    "copy": "Walk past the produce section once. See the fruit and veg on your list together, with the quantities you need.\n\nSave this shopping tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "Walk past the produce section once. See the fruit and veg on your list together, with the quantities you need.\n\nSave this shopping tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun"
+  },
+  {
+    "id": "S03",
+    "folder": "square_posts",
+    "file": "03_benefits.png",
+    "title": "Planning essentials",
+    "layout": "steps",
+    "theme": "cream",
+    "screens": [],
+    "art": [
+      "tomato",
+      "pear"
+    ],
+    "headline": "A little less|to remember.",
+    "support": "Three things to get out of your head.",
+    "cta": "Save for the weekend",
+    "caption": "📝 Put the regulars in Favorites, assign the bread run and set a restock reminder. That leaves a little more room for the rest of your day.",
+    "topic": "family",
+    "points": [
+      "Favorite your usual items",
+      "Assign the bread run",
+      "Set a restock reminder"
+    ],
+    "group": "S03",
+    "order": 17,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1080,
+    "path": "square_posts/03_benefits.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#FamilyShopping",
+      "#SharedChores",
+      "#FamilyLife"
+    ],
+    "alt": "Smart Family Grocery List. A little less to remember. Three things to get out of your head. Favorite your usual items. Assign the bread run. Set a restock reminder. Illustration of a bright red tomato, a green pear. Save for the weekend.",
+    "copy": "📝 Put the regulars in Favorites, assign the bread run and set a restock reminder. That leaves a little more room for the rest of your day.\n\nSave for the weekend.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #FamilyShopping #SharedChores #FamilyLife",
+    "postCopy": "📝 Put the regulars in Favorites, assign the bread run and set a restock reminder. That leaves a little more room for the rest of your day.\n\nSave for the weekend.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #FamilyShopping #SharedChores #FamilyLife"
+  },
+  {
+    "id": "S04",
+    "folder": "square_posts",
+    "file": "04_app_launch.png",
+    "title": "Android sneak peek",
+    "layout": "scene",
+    "theme": "peach",
+    "screens": [],
+    "art": [
+      "market"
+    ],
+    "headline": "Grocery day,|together.",
+    "support": "Plan your household shop. Coming soon to Android.",
+    "cta": "Follow the launch",
+    "caption": "A short list for the corner shop or a whole week of groceries? Smart Family Grocery List is coming to Android for both kinds of trip.",
+    "topic": "launch",
+    "group": "S04",
+    "order": 28,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1080,
+    "path": "square_posts/04_app_launch.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Grocery day, together. Plan your household shop. Coming soon to Android. Illustration of two shoppers choosing tomatoes and checking a phone at the market. Follow the launch.",
+    "copy": "A short list for the corner shop or a whole week of groceries? Smart Family Grocery List is coming to Android for both kinds of trip.\n\nFollow the launch.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "A short list for the corner shop or a whole week of groceries? Smart Family Grocery List is coming to Android for both kinds of trip.\n\nFollow the launch.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "S05",
+    "folder": "square_posts",
+    "file": "05_download_promotion.png",
+    "title": "Download announcement preview",
+    "layout": "side",
+    "theme": "teal",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "bag"
+    ],
+    "headline": "Make room|for your|next list.",
+    "support": "Coming soon to Android.",
+    "cta": "Follow for the link",
+    "caption": "A shopping list you can take into the store even when the signal drops. We’ll post the official download link when it’s ready.",
+    "topic": "launch",
+    "group": "S05",
+    "order": 31,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1080,
+    "path": "square_posts/05_download_promotion.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Make room for your next list. Coming soon to Android. Android screen showing separate shopping lists with progress and estimates. Follow for the link.",
+    "copy": "A shopping list you can take into the store even when the signal drops. We’ll post the official download link when it’s ready.\n\nFollow for the link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "A shopping list you can take into the store even when the signal drops. We’ll post the official download link when it’s ready.\n\nFollow for the link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "C101",
+    "folder": "carousels/discover_app",
+    "file": "01_hook.png",
+    "title": "Discover the app",
+    "layout": "scene",
+    "theme": "pine",
+    "screens": [],
+    "art": [
+      "cart"
+    ],
+    "headline": "What’s missing|from your list?",
+    "support": "A grocery plan can include the price tag, too.",
+    "cta": "Swipe to find out",
+    "caption": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.",
+    "topic": "intro",
+    "group": "C1",
+    "order": 4,
+    "slide": 1,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/01_hook.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryPlanning",
+      "#HouseholdTips",
+      "#ShoppingList"
+    ],
+    "alt": "Smart Family Grocery List. What’s missing from your list? A grocery plan can include the price tag, too. Illustration of a shopping cart full of fresh groceries. Swipe to find out.",
+    "copy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nSwipe to find out.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C102",
+    "folder": "carousels/discover_app",
+    "file": "02_problem.png",
+    "title": "The forgotten essential",
+    "layout": "arrange",
+    "theme": "butter",
+    "screens": [],
+    "art": [
+      "carrots",
+      "tomato",
+      "bread"
+    ],
+    "headline": "All that shopping.|Still no milk.",
+    "support": "A mental list gets crowded fast when everyone needs something.",
+    "cta": "See a simpler way",
+    "caption": "You remembered the tomatoes and the bread, then spotted the empty carton at breakfast. Sound familiar?",
+    "topic": "life",
+    "group": "C1",
+    "order": 4,
+    "slide": 2,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/02_problem.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#MarketDay",
+      "#FamilyMeals",
+      "#GroceryShopping"
+    ],
+    "alt": "Smart Family Grocery List. All that shopping. Still no milk. A mental list gets crowded fast when everyone needs something. Illustration of two leafy carrots, a bright red tomato, a loaf of bread. See a simpler way.",
+    "copy": "You remembered the tomatoes and the bread, then spotted the empty carton at breakfast. Sound familiar?\n\nSee a simpler way.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C103",
+    "folder": "carousels/discover_app",
+    "file": "03_solution.png",
+    "title": "A list for every occasion",
+    "layout": "side",
+    "theme": "cream",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "bag"
+    ],
+    "headline": "Give each|trip its|own list.",
+    "support": "Separate the weekly shop from a quick pantry refill.",
+    "cta": "See what else fits",
+    "caption": "Keep Sunday brunch and household essentials on separate lists. Each gets its own progress count and price estimate.",
+    "topic": "list",
+    "group": "C1",
+    "order": 4,
+    "slide": 3,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/03_solution.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryList",
+      "#MealPlanning",
+      "#WeeklyShop"
+    ],
+    "alt": "Smart Family Grocery List. Give each trip its own list. Separate the weekly shop from a quick pantry refill. Android screen showing separate shopping lists with progress and estimates. See what else fits.",
+    "copy": "Keep Sunday brunch and household essentials on separate lists. Each gets its own progress count and price estimate.\n\nSee what else fits.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C104",
+    "folder": "carousels/discover_app",
+    "file": "04_features.png",
+    "title": "See the estimate and the total",
+    "layout": "duo",
+    "theme": "mint",
+    "screens": [
+      "shopping",
+      "budget"
+    ],
+    "art": [
+      "carrots",
+      "orange"
+    ],
+    "headline": "Check off items.|Check the cost.",
+    "support": "Compare your running total with the plan, then log the bill.",
+    "cta": "See the bigger picture",
+    "caption": "🥦 Update a price in the aisle and check the item off. Confirm the final expense to include it in your budget.",
+    "topic": "shop",
+    "group": "C1",
+    "order": 4,
+    "slide": 4,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/04_features.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. Check off items. Check the cost. Compare your running total with the plan, then log the bill. Android screens showing the shopping view with items grouped by category and a running total and the monthly limit, spending and remaining amount. See the bigger picture.",
+    "copy": "🥦 Update a price in the aisle and check the item off. Confirm the final expense to include it in your budget.\n\nSee the bigger picture.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C105",
+    "folder": "carousels/discover_app",
+    "file": "05_benefits.png",
+    "title": "Review your grocery spending",
+    "layout": "sideR",
+    "theme": "peach",
+    "screens": [
+      "reports"
+    ],
+    "art": [
+      "tomato"
+    ],
+    "headline": "Where did|the money|go?",
+    "support": "Compare four months and see spending by category.",
+    "cta": "One more swipe",
+    "caption": "A chart makes it easier to spot which grocery categories took the biggest share of the month.",
+    "topic": "report",
+    "group": "C1",
+    "order": 4,
+    "slide": 5,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/05_benefits.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#ExpenseTracker",
+      "#GroceryBudget",
+      "#HouseholdSpending"
+    ],
+    "alt": "Smart Family Grocery List. Where did the money go? Compare four months and see spending by category. Android screen showing four months of spending and a category chart. One more swipe.",
+    "copy": "A chart makes it easier to spot which grocery categories took the biggest share of the month.\n\nOne more swipe.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ExpenseTracker #GroceryBudget #HouseholdSpending",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C106",
+    "folder": "carousels/discover_app",
+    "file": "06_cta.png",
+    "title": "Save the app preview",
+    "layout": "scene",
+    "theme": "pine",
+    "screens": [],
+    "art": [
+      "market"
+    ],
+    "headline": "Bring everyone|into the plan.",
+    "support": "Smart Family Grocery List is coming soon to Android.",
+    "cta": "Follow for launch news",
+    "caption": "Ready for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.",
+    "topic": "launch",
+    "group": "C1",
+    "order": 4,
+    "slide": 6,
+    "campaign": "Discover the app",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/discover_app/06_cta.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Bring everyone into the plan. Smart Family Grocery List is coming soon to Android. Illustration of two shoppers choosing tomatoes and checking a phone at the market. Follow for launch news.",
+    "copy": "Ready for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay"
+  },
+  {
+    "id": "C201",
+    "folder": "carousels/how_it_works",
+    "file": "01_intro.png",
+    "title": "How it works",
+    "layout": "stage",
+    "theme": "teal",
+    "screens": [
+      "dashboard"
+    ],
+    "art": [
+      "basket",
+      "bread"
+    ],
+    "headline": "From first item|to final bill.",
+    "support": "Take a grocery trip in four simple steps.",
+    "cta": "Swipe to get started",
+    "caption": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.",
+    "topic": "list",
+    "group": "C2",
+    "order": 14,
+    "slide": 1,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/01_intro.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryList",
+      "#MealPlanning",
+      "#WeeklyShop"
+    ],
+    "alt": "Smart Family Grocery List. From first item to final bill. Take a grocery trip in four simple steps. Android screen showing the home dashboard with a monthly budget and active lists. Swipe to get started.",
+    "copy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nSwipe to get started.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C202",
+    "folder": "carousels/how_it_works",
+    "file": "02_getting_started.png",
+    "title": "Step 1 · Set up",
+    "layout": "sideR",
+    "theme": "cream",
+    "screens": [
+      "family"
+    ],
+    "art": [
+      "pear"
+    ],
+    "headline": "Start with|your home.",
+    "support": "Choose a household name and add local family profiles.",
+    "cta": "Next up, the list",
+    "caption": "Choose a display name and household currency. Add a local profile for each person who helps with shopping. No account is needed for this step.",
+    "topic": "family",
+    "step": 1,
+    "group": "C2",
+    "order": 14,
+    "slide": 2,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/02_getting_started.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#FamilyShopping",
+      "#SharedChores",
+      "#FamilyLife"
+    ],
+    "alt": "Smart Family Grocery List. Start with your home. Choose a household name and add local family profiles. Android screen showing local household profiles and their purchase totals. Next up, the list.",
+    "copy": "Choose a display name and household currency. Add a local profile for each person who helps with shopping. No account is needed for this step.\n\nNext up, the list.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #FamilyShopping #SharedChores #FamilyLife",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C203",
+    "folder": "carousels/how_it_works",
+    "file": "03_primary_action.png",
+    "title": "Step 2 · Add groceries",
+    "layout": "stage",
+    "theme": "mint",
+    "screens": [
+      "favorites"
+    ],
+    "art": [
+      "milk",
+      "bananas"
+    ],
+    "headline": "Build your|weekly list.",
+    "support": "Add the basics from Quick Add and adjust quantities.",
+    "cta": "Head to the shop",
+    "caption": "🥛 Two litres of milk this week? Bring back a favorite and change the amount to match the plan.",
+    "topic": "fast",
+    "step": 2,
+    "group": "C2",
+    "order": 14,
+    "slide": 3,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/03_primary_action.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#QuickAdd",
+      "#WeeklyEssentials",
+      "#ShoppingTips"
+    ],
+    "alt": "Smart Family Grocery List. Build your weekly list. Add the basics from Quick Add and adjust quantities. Android screen showing Quick Add with starred groceries and quantities. Head to the shop.",
+    "copy": "🥛 Two litres of milk this week? Bring back a favorite and change the amount to match the plan.\n\nHead to the shop.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C204",
+    "folder": "carousels/how_it_works",
+    "file": "04_secondary_action.png",
+    "title": "Step 3 · Shop",
+    "layout": "side",
+    "theme": "sky",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "carrots"
+    ],
+    "headline": "Tick off|each item.",
+    "support": "Update prices as you go and confirm your purchase at checkout.",
+    "cta": "See the result",
+    "caption": "That bunch of bananas costs more today. Change the price before you check out so the receipt reflects what you actually paid.",
+    "topic": "shop",
+    "step": 3,
+    "group": "C2",
+    "order": 14,
+    "slide": 4,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/04_secondary_action.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. Tick off each item. Update prices as you go and confirm your purchase at checkout. Android screen showing the shopping view with items grouped by category and a running total. See the result.",
+    "copy": "That bunch of bananas costs more today. Change the price before you check out so the receipt reflects what you actually paid.\n\nSee the result.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C205",
+    "folder": "carousels/how_it_works",
+    "file": "05_results.png",
+    "title": "Step 4 · Review",
+    "layout": "duo",
+    "theme": "butter",
+    "screens": [
+      "budget",
+      "reports"
+    ],
+    "art": [
+      "tomato",
+      "bread"
+    ],
+    "headline": "See what|you spent.",
+    "support": "Review the month’s balance and compare categories.",
+    "cta": "Save the routine",
+    "caption": "Each saved purchase feeds the monthly view. Look at what’s left, then compare spending across categories in Reports.",
+    "topic": "report",
+    "step": 4,
+    "group": "C2",
+    "order": 14,
+    "slide": 5,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/05_results.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#ExpenseTracker",
+      "#GroceryBudget",
+      "#HouseholdSpending"
+    ],
+    "alt": "Smart Family Grocery List. See what you spent. Review the month’s balance and compare categories. Android screens showing the monthly limit, spending and remaining amount and four months of spending and a category chart. Save the routine.",
+    "copy": "Each saved purchase feeds the monthly view. Look at what’s left, then compare spending across categories in Reports.\n\nSave the routine.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ExpenseTracker #GroceryBudget #HouseholdSpending",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C206",
+    "folder": "carousels/how_it_works",
+    "file": "06_cta.png",
+    "title": "Keep the walkthrough",
+    "layout": "steps",
+    "theme": "teal",
+    "screens": [],
+    "art": [
+      "orange",
+      "tomato"
+    ],
+    "headline": "Ready for your|next shop?",
+    "support": "Here’s the short version. Android launch coming soon.",
+    "cta": "Save this walkthrough",
+    "caption": "Keep these steps for launch day. You can use local lists offline from the first trip.",
+    "topic": "launch",
+    "points": [
+      "Name your household",
+      "Make your list and shop",
+      "Save the bill and review it"
+    ],
+    "group": "C2",
+    "order": 14,
+    "slide": 6,
+    "campaign": "How it works",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/how_it_works/06_cta.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Ready for your next shop? Here’s the short version. Android launch coming soon. Name your household. Make your list and shop. Save the bill and review it. Illustration of a sliced orange, a bright red tomato. Save this walkthrough.",
+    "copy": "Keep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping"
+  },
+  {
+    "id": "C301",
+    "folder": "carousels/why_you_need_it",
+    "file": "01_hook.png",
+    "title": "Why you need it",
+    "layout": "scene",
+    "theme": "cream",
+    "screens": [],
+    "art": [
+      "market"
+    ],
+    "headline": "Can grocery day|feel easier?",
+    "support": "Four little changes for your next trip.",
+    "cta": "Swipe for the first one",
+    "caption": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.",
+    "topic": "life",
+    "group": "C3",
+    "order": 25,
+    "slide": 1,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/01_hook.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#MarketDay",
+      "#FamilyMeals",
+      "#GroceryShopping"
+    ],
+    "alt": "Smart Family Grocery List. Can grocery day feel easier? Four little changes for your next trip. Illustration of two shoppers choosing tomatoes and checking a phone at the market. Swipe for the first one.",
+    "copy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nSwipe for the first one.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "C302",
+    "folder": "carousels/why_you_need_it",
+    "file": "02_benefit_01.png",
+    "title": "Benefit 1 · Reuse staples",
+    "layout": "side",
+    "theme": "peach",
+    "screens": [
+      "favorites"
+    ],
+    "art": [
+      "milk"
+    ],
+    "headline": "Skip the|retyping.",
+    "support": "Keep regular groceries in Favorites for next time.",
+    "cta": "See the second tip",
+    "caption": "If milk, yogurt and eggs make the list every week, save them as favorites and bring them back with a tap.",
+    "topic": "fast",
+    "group": "C3",
+    "order": 25,
+    "slide": 2,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/02_benefit_01.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#QuickAdd",
+      "#WeeklyEssentials",
+      "#ShoppingTips"
+    ],
+    "alt": "Smart Family Grocery List. Skip the retyping. Keep regular groceries in Favorites for next time. Android screen showing Quick Add with starred groceries and quantities. See the second tip.",
+    "copy": "If milk, yogurt and eggs make the list every week, save them as favorites and bring them back with a tap.\n\nSee the second tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "C303",
+    "folder": "carousels/why_you_need_it",
+    "file": "03_benefit_02.png",
+    "title": "Benefit 2 · Share the errands",
+    "layout": "sideR",
+    "theme": "lemon",
+    "screens": [
+      "family"
+    ],
+    "art": [
+      "bag"
+    ],
+    "headline": "Know who’s|getting|what.",
+    "support": "Assign items to local profiles and send a text copy of the list.",
+    "cta": "On to the next tip",
+    "caption": "🥖 Give the bread run a name. Assign it to a family profile on your phone, then share the list as text.",
+    "topic": "family",
+    "group": "C3",
+    "order": 25,
+    "slide": 3,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/03_benefit_02.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#FamilyShopping",
+      "#SharedChores",
+      "#FamilyLife"
+    ],
+    "alt": "Smart Family Grocery List. Know who’s getting what. Assign items to local profiles and send a text copy of the list. Android screen showing local household profiles and their purchase totals. On to the next tip.",
+    "copy": "🥖 Give the bread run a name. Assign it to a family profile on your phone, then share the list as text.\n\nOn to the next tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #FamilyShopping #SharedChores #FamilyLife",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "C304",
+    "folder": "carousels/why_you_need_it",
+    "file": "04_benefit_03.png",
+    "title": "Benefit 3 · Budget visibility",
+    "layout": "stage",
+    "theme": "pine",
+    "screens": [
+      "budget"
+    ],
+    "art": [
+      "orange",
+      "carrots"
+    ],
+    "headline": "Know when|you’re close.",
+    "support": "Choose when to get a grocery budget alert.",
+    "cta": "One last benefit",
+    "caption": "Set a monthly limit and pick your alert threshold. Allow Android notifications if you want a heads-up outside the app.",
+    "topic": "money",
+    "group": "C3",
+    "order": 25,
+    "slide": 4,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/04_benefit_03.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryBudget",
+      "#HouseholdBudget",
+      "#BudgetPlanning"
+    ],
+    "alt": "Smart Family Grocery List. Know when you’re close. Choose when to get a grocery budget alert. Android screen showing the monthly limit, spending and remaining amount. One last benefit.",
+    "copy": "Set a monthly limit and pick your alert threshold. Allow Android notifications if you want a heads-up outside the app.\n\nOne last benefit.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryBudget #HouseholdBudget #BudgetPlanning",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "C305",
+    "folder": "carousels/why_you_need_it",
+    "file": "05_benefit_04.png",
+    "title": "Benefit 4 · Offline access",
+    "layout": "side",
+    "theme": "mint",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "basket"
+    ],
+    "headline": "Keep your|list offline.",
+    "support": "Open local lists without a signal or an online account.",
+    "cta": "Bring it all together",
+    "caption": "The grocery aisle with no reception can still be a good place to shop. Your local lists work without mobile data.",
+    "topic": "offline",
+    "group": "C3",
+    "order": 25,
+    "slide": 5,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/05_benefit_04.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#OfflineApps",
+      "#AndroidTips",
+      "#GroceryList"
+    ],
+    "alt": "Smart Family Grocery List. Keep your list offline. Open local lists without a signal or an online account. Android screen showing separate shopping lists with progress and estimates. Bring it all together.",
+    "copy": "The grocery aisle with no reception can still be a good place to shop. Your local lists work without mobile data.\n\nBring it all together.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #OfflineApps #AndroidTips #GroceryList",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "C306",
+    "folder": "carousels/why_you_need_it",
+    "file": "06_cta.png",
+    "title": "Choose a favorite",
+    "layout": "arrange",
+    "theme": "cream",
+    "screens": [],
+    "art": [
+      "pear",
+      "orange",
+      "tomato"
+    ],
+    "headline": "What’s first|on your list?",
+    "support": "Favorites, family profiles, budget alerts or offline shopping?",
+    "cta": "Comment with your pick",
+    "caption": "Which feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.",
+    "topic": "launch",
+    "group": "C3",
+    "order": 25,
+    "slide": 6,
+    "campaign": "Why you need it",
+    "width": 1080,
+    "height": 1350,
+    "path": "carousels/why_you_need_it/06_cta.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. What’s first on your list? Favorites, family profiles, budget alerts or offline shopping? Illustration of a green pear, a sliced orange, a bright red tomato. Comment with your pick.",
+    "copy": "Which feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd"
+  },
+  {
+    "id": "T01",
+    "folder": "stories",
+    "file": "01_app_launch.png",
+    "title": "Story · Launch preview",
+    "layout": "scene",
+    "theme": "pine",
+    "screens": [],
+    "art": [
+      "cart"
+    ],
+    "headline": "A fresh start|for grocery day.",
+    "support": "Your lists and monthly budget are coming together on Android.",
+    "cta": "Follow for launch news",
+    "caption": "A first look at Smart Family Grocery List. Coming soon for your next grocery run. 🛒",
+    "topic": "launch",
+    "group": "T01",
+    "order": 3,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "stories/01_app_launch.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. A fresh start for grocery day. Your lists and monthly budget are coming together on Android. Illustration of a shopping cart full of fresh groceries. Follow for launch news.",
+    "copy": "A first look at Smart Family Grocery List. Coming soon for your next grocery run. 🛒\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "A first look at Smart Family Grocery List. Coming soon for your next grocery run. 🛒\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "T02",
+    "folder": "stories",
+    "file": "02_feature_spotlight.png",
+    "title": "Story · Shopping mode",
+    "layout": "stage",
+    "theme": "lemon",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "carrots",
+      "tomato"
+    ],
+    "headline": "What’s still|on the list?",
+    "support": "See what’s left as you check off each item.",
+    "cta": "Share this preview",
+    "caption": "Fresh fruit first, veggies next. Shopping mode keeps the progress count and your running total in view.",
+    "topic": "shop",
+    "group": "T02",
+    "order": 8,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "stories/02_feature_spotlight.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. What’s still on the list? See what’s left as you check off each item. Android screen showing the shopping view with items grouped by category and a running total. Share this preview.",
+    "copy": "Fresh fruit first, veggies next. Shopping mode keeps the progress count and your running total in view.\n\nShare this preview.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "Fresh fruit first, veggies next. Shopping mode keeps the progress count and your running total in view.\n\nShare this preview.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun"
+  },
+  {
+    "id": "T03",
+    "folder": "stories",
+    "file": "03_problem_solution.png",
+    "title": "Story · Restock reminders",
+    "layout": "side",
+    "theme": "peach",
+    "screens": [
+      "reminders"
+    ],
+    "art": [
+      "milk"
+    ],
+    "headline": "Last drop|of milk?",
+    "support": "Schedule a reminder for your next refill.",
+    "cta": "Reply with your essential",
+    "caption": "🥛 Are you always down to the last drop? Pick a day and time for a recurring shopping reminder.",
+    "topic": "remind",
+    "group": "T03",
+    "order": 15,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "stories/03_problem_solution.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#ShoppingReminder",
+      "#WeeklyRoutine",
+      "#GroceryRun"
+    ],
+    "alt": "Smart Family Grocery List. Last drop of milk? Schedule a reminder for your next refill. Android screen showing planned grocery trips and scheduled reminders. Reply with your essential.",
+    "copy": "🥛 Are you always down to the last drop? Pick a day and time for a recurring shopping reminder.\n\nReply with your essential.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ShoppingReminder #WeeklyRoutine #GroceryRun",
+    "postCopy": "🥛 Are you always down to the last drop? Pick a day and time for a recurring shopping reminder.\n\nReply with your essential.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #ShoppingReminder #WeeklyRoutine #GroceryRun"
+  },
+  {
+    "id": "T04",
+    "folder": "stories",
+    "file": "04_benefits.png",
+    "title": "Story · Three ways to plan",
+    "layout": "steps",
+    "theme": "mint",
+    "screens": [],
+    "art": [
+      "bread",
+      "tomato"
+    ],
+    "headline": "Plan once.|Reuse more.",
+    "support": "Three shortcuts for the weekly shop.",
+    "cta": "Save these ideas",
+    "caption": "Turn a previous receipt into a fresh list, bring back a favorite or schedule a weekly nudge. What would you try?",
+    "topic": "fast",
+    "points": [
+      "Reuse a past receipt",
+      "Add a favorite in a tap",
+      "Repeat a weekly reminder"
+    ],
+    "group": "T04",
+    "order": 22,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "stories/04_benefits.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#QuickAdd",
+      "#WeeklyEssentials",
+      "#ShoppingTips"
+    ],
+    "alt": "Smart Family Grocery List. Plan once. Reuse more. Three shortcuts for the weekly shop. Reuse a past receipt. Add a favorite in a tap. Repeat a weekly reminder. Illustration of a loaf of bread, a bright red tomato. Save these ideas.",
+    "copy": "Turn a previous receipt into a fresh list, bring back a favorite or schedule a weekly nudge. What would you try?\n\nSave these ideas.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips",
+    "postCopy": "Turn a previous receipt into a fresh list, bring back a favorite or schedule a weekly nudge. What would you try?\n\nSave these ideas.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips"
+  },
+  {
+    "id": "T05",
+    "folder": "stories",
+    "file": "05_download_preview.png",
+    "title": "Story · Launch link preview",
+    "layout": "duo",
+    "theme": "teal",
+    "screens": [
+      "lists",
+      "budget"
+    ],
+    "art": [
+      "orange",
+      "pear"
+    ],
+    "headline": "Your next list|is taking shape.",
+    "support": "Smart Family Grocery List is coming soon to Android.",
+    "cta": "Follow for the download link",
+    "caption": "A place to plan the trip and record the bill. Watch this space for the official Android link.",
+    "topic": "launch",
+    "group": "T05",
+    "order": 32,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "stories/05_download_preview.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidApps",
+      "#ComingSoon",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Your next list is taking shape. Smart Family Grocery List is coming soon to Android. Android screens showing separate shopping lists with progress and estimates and the monthly limit, spending and remaining amount. Follow for the download link.",
+    "copy": "A place to plan the trip and record the bill. Watch this space for the official Android link.\n\nFollow for the download link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner",
+    "postCopy": "A place to plan the trip and record the bill. Watch this space for the official Android link.\n\nFollow for the download link.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidApps #ComingSoon #GroceryPlanner"
+  },
+  {
+    "id": "R01",
+    "folder": "reel_covers",
+    "file": "01_app_tour.png",
+    "title": "Reel · First look",
+    "layout": "cover",
+    "theme": "butter",
+    "screens": [
+      "dashboard"
+    ],
+    "art": [
+      "basket",
+      "orange"
+    ],
+    "headline": "Your grocery|day in one app.",
+    "support": "A first look at the Home screen.",
+    "cta": "Follow for the tour",
+    "caption": "👀 A quick look at Home, from your active shopping lists to the amount remaining this month.",
+    "topic": "ui",
+    "group": "R01",
+    "order": 5,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "reel_covers/01_app_tour.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#AndroidDesign",
+      "#AppPreview",
+      "#GroceryPlanner"
+    ],
+    "alt": "Smart Family Grocery List. Your grocery day in one app. A first look at the Home screen. Android screen showing the home dashboard with a monthly budget and active lists. Follow for the tour.",
+    "copy": "👀 A quick look at Home, from your active shopping lists to the amount remaining this month.\n\nFollow for the tour.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner",
+    "postCopy": "👀 A quick look at Home, from your active shopping lists to the amount remaining this month.\n\nFollow for the tour.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #AndroidDesign #AppPreview #GroceryPlanner"
+  },
+  {
+    "id": "R02",
+    "folder": "reel_covers",
+    "file": "02_shopping_mode.png",
+    "title": "Reel · In the aisle",
+    "layout": "cover",
+    "theme": "pine",
+    "screens": [
+      "shopping"
+    ],
+    "art": [
+      "tomato",
+      "carrots"
+    ],
+    "headline": "Shop it.|Tick it off.",
+    "support": "Check prices and track your basket.",
+    "cta": "Save this grocery tip",
+    "caption": "How much is in your basket so far? Compare the running purchase total with your estimate before you reach the till.",
+    "topic": "shop",
+    "group": "R02",
+    "order": 12,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "reel_covers/02_shopping_mode.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryShopping",
+      "#ShoppingTips",
+      "#SupermarketRun"
+    ],
+    "alt": "Smart Family Grocery List. Shop it. Tick it off. Check prices and track your basket. Android screen showing the shopping view with items grouped by category and a running total. Save this grocery tip.",
+    "copy": "How much is in your basket so far? Compare the running purchase total with your estimate before you reach the till.\n\nSave this grocery tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun",
+    "postCopy": "How much is in your basket so far? Compare the running purchase total with your estimate before you reach the till.\n\nSave this grocery tip.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryShopping #ShoppingTips #SupermarketRun"
+  },
+  {
+    "id": "R03",
+    "folder": "reel_covers",
+    "file": "03_monthly_budget.png",
+    "title": "Reel · Monthly budget",
+    "layout": "cover",
+    "theme": "mint",
+    "screens": [
+      "budget"
+    ],
+    "art": [
+      "pear",
+      "bread"
+    ],
+    "headline": "Where’s my|budget going?",
+    "support": "See the month’s balance at a glance.",
+    "cta": "Share with a budget buddy",
+    "caption": "💚 How much of the grocery budget is left? Open the month’s totals to check before planning another trip.",
+    "topic": "money",
+    "group": "R03",
+    "order": 19,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "reel_covers/03_monthly_budget.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#GroceryBudget",
+      "#HouseholdBudget",
+      "#BudgetPlanning"
+    ],
+    "alt": "Smart Family Grocery List. Where’s my budget going? See the month’s balance at a glance. Android screen showing the monthly limit, spending and remaining amount. Share with a budget buddy.",
+    "copy": "💚 How much of the grocery budget is left? Open the month’s totals to check before planning another trip.\n\nShare with a budget buddy.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryBudget #HouseholdBudget #BudgetPlanning",
+    "postCopy": "💚 How much of the grocery budget is left? Open the month’s totals to check before planning another trip.\n\nShare with a budget buddy.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryBudget #HouseholdBudget #BudgetPlanning"
+  },
+  {
+    "id": "R04",
+    "folder": "reel_covers",
+    "file": "04_quick_add.png",
+    "title": "Reel · Quick Add",
+    "layout": "cover",
+    "theme": "peach",
+    "screens": [
+      "favorites"
+    ],
+    "art": [
+      "bananas",
+      "milk"
+    ],
+    "headline": "Your favorites,|in a tap.",
+    "support": "Give repeat groceries a shortcut.",
+    "cta": "Save for your next list",
+    "caption": "When you shop for the same breakfast every week, Quick Add gives those ingredients a head start.",
+    "topic": "fast",
+    "group": "R04",
+    "order": 24,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "reel_covers/04_quick_add.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#QuickAdd",
+      "#WeeklyEssentials",
+      "#ShoppingTips"
+    ],
+    "alt": "Smart Family Grocery List. Your favorites, in a tap. Give repeat groceries a shortcut. Android screen showing Quick Add with starred groceries and quantities. Save for your next list.",
+    "copy": "When you shop for the same breakfast every week, Quick Add gives those ingredients a head start.\n\nSave for your next list.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips",
+    "postCopy": "When you shop for the same breakfast every week, Quick Add gives those ingredients a head start.\n\nSave for your next list.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #QuickAdd #WeeklyEssentials #ShoppingTips"
+  },
+  {
+    "id": "R05",
+    "folder": "reel_covers",
+    "file": "05_offline_shopping.png",
+    "title": "Reel · Shopping offline",
+    "layout": "cover",
+    "theme": "teal",
+    "screens": [
+      "lists"
+    ],
+    "art": [
+      "bag",
+      "tomato"
+    ],
+    "headline": "No Wi-Fi?|Go shopping.",
+    "support": "Open your local grocery list offline.",
+    "cta": "Follow for launch day",
+    "caption": "📵 Keep a local list handy on your phone. It works without an internet connection or an account. Coming soon to Android.",
+    "topic": "offline",
+    "group": "R05",
+    "order": 30,
+    "slide": 1,
+    "campaign": "",
+    "width": 1080,
+    "height": 1920,
+    "path": "reel_covers/05_offline_shopping.png",
+    "hashtags": [
+      "#SmartFamilyGroceryList",
+      "#GroceryShoppingIndia",
+      "#OfflineApps",
+      "#AndroidTips",
+      "#GroceryList"
+    ],
+    "alt": "Smart Family Grocery List. No Wi-Fi? Go shopping. Open your local grocery list offline. Android screen showing separate shopping lists with progress and estimates. Follow for launch day.",
+    "copy": "📵 Keep a local list handy on your phone. It works without an internet connection or an account. Coming soon to Android.\n\nFollow for launch day.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #OfflineApps #AndroidTips #GroceryList",
+    "postCopy": "📵 Keep a local list handy on your phone. It works without an internet connection or an account. Coming soon to Android.\n\nFollow for launch day.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #OfflineApps #AndroidTips #GroceryList"
+  }
+]

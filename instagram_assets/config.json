@@ -1,0 +1,1175 @@
+{
+  "app": {
+    "name": "Smart Family Grocery List",
+    "package": "com.smartfamily.grocerylist",
+    "description": "An Android grocery planner for building household lists, checking off purchases and following a monthly budget, even offline.",
+    "icon": "brand_assets/app-icon.png",
+    "iconSource": "play_store_assets/app_icon/app_icon_512x512.png",
+    "audience": "Households, shared flats and solo shoppers who plan groceries and track spending. English copy with Indian grocery examples.",
+    "platform": "Android",
+    "url": null,
+    "publicationStatus": "coming_soon",
+    "availabilityCheck": "30 December 2026 · Google Play India returned HTTP 404 for the package. No verified public listing.",
+    "features": [
+      "Local household profiles and item assignments",
+      "Multiple grocery lists with quantities, units, estimated and actual prices",
+      "Category-based shopping mode and running total",
+      "Favorites, recent and frequent groceries",
+      "Category management and notices",
+      "Checkout receipts, history and list reuse",
+      "Monthly budgets and threshold alerts",
+      "Expense records and spending reports",
+      "Shopping reminders and calendar",
+      "Offline SQLite storage without account creation",
+      "Optional password-protected backup, restore and CSV transfers",
+      "Text sharing of lists and receipts",
+      "Theme, currency, date and unit settings",
+      "Optional Supabase sync with owner, editor and viewer roles in configured builds only"
+    ]
+  },
+  "language": "en",
+  "languages": {
+    "en": "English",
+    "hi": "Hindi",
+    "hinglish": "Hinglish"
+  },
+  "localeOverrides": {
+    "hi": "marketing/locales/hi.json",
+    "hinglish": "marketing/locales/hinglish.json"
+  },
+  "brand": {
+    "primary": "#16803c",
+    "mint": "#dcfce7",
+    "secondary": "#0f766e",
+    "ink": "#17251c",
+    "pine": "#073f30",
+    "cream": "#fff9e9",
+    "lime": "#e2f873",
+    "persimmon": "#ff5635",
+    "iconGreen": "#107e45"
+  },
+  "type": {
+    "display": "Bricolage Grotesque",
+    "body": "DM Sans",
+    "accent": "Fraunces",
+    "hindi": "Noto Sans Devanagari",
+    "app": "Android system sans-serif, Material 3"
+  },
+  "themes": {
+    "pine": [
+      "#083f32",
+      "#09533d",
+      "#fff9e9",
+      "#e1f978",
+      "#297557"
+    ],
+    "mint": [
+      "#e1fbed",
+      "#c1f2d2",
+      "#093f32",
+      "#076444",
+      "#a1dfb6"
+    ],
+    "peach": [
+      "#ffede1",
+      "#ffceae",
+      "#113f31",
+      "#a03317",
+      "#ffbd92"
+    ],
+    "cream": [
+      "#fffbeb",
+      "#fff1c9",
+      "#093e31",
+      "#a8391b",
+      "#fce090"
+    ],
+    "lemon": [
+      "#f1fb9a",
+      "#def578",
+      "#103b2b",
+      "#0b5936",
+      "#c2e95b"
+    ],
+    "teal": [
+      "#083e41",
+      "#065a53",
+      "#fffbe8",
+      "#ffe17e",
+      "#22716b"
+    ],
+    "butter": [
+      "#fff0ad",
+      "#ffdb74",
+      "#103f30",
+      "#93311b",
+      "#ffcd69"
+    ],
+    "sky": [
+      "#ebf5fe",
+      "#c5e4fd",
+      "#103e35",
+      "#185a80",
+      "#add6ff"
+    ]
+  },
+  "formats": {
+    "feed_posts": [
+      1080,
+      1350
+    ],
+    "square_posts": [
+      1080,
+      1080
+    ],
+    "carousels": [
+      1080,
+      1350
+    ],
+    "stories": [
+      1080,
+      1920
+    ],
+    "reel_covers": [
+      1080,
+      1920
+    ]
+  },
+  "campaigns": {
+    "discover_app": "Discover the app",
+    "how_it_works": "How it works",
+    "why_you_need_it": "Why you need it"
+  },
+  "screenshots": {
+    "dashboard": "raw_screenshots/01_dashboard.png",
+    "lists": "raw_screenshots/02_lists.png",
+    "shopping": "raw_screenshots/03_shopping.png",
+    "favorites": "raw_screenshots/04_favorites.png",
+    "family": "raw_screenshots/05_family.png",
+    "budget": "raw_screenshots/06_budget.png",
+    "reports": "raw_screenshots/07_reports.png",
+    "reminders": "raw_screenshots/08_reminders.png"
+  },
+  "capture": {
+    "source": "play_store_assets/screenshots/raw",
+    "fixture": "play_store_assets/scripts/capture.dart",
+    "metadata": "play_store_assets/design_source/phone.json",
+    "demo": true
+  },
+  "illustrations": {
+    "basket": "a green basket filled with fresh produce",
+    "tomato": "a bright red tomato",
+    "orange": "a sliced orange",
+    "carrots": "two leafy carrots",
+    "milk": "a bottle of milk and eggs",
+    "bananas": "a bunch of bananas",
+    "bread": "a loaf of bread",
+    "bag": "a striped market bag",
+    "pear": "a green pear",
+    "cart": "a shopping cart full of fresh groceries",
+    "market": "two shoppers choosing tomatoes and checking a phone at the market"
+  },
+  "topicTags": {
+    "launch": "AndroidApps ComingSoon GroceryPlanner",
+    "intro": "GroceryPlanning HouseholdTips ShoppingList",
+    "list": "GroceryList MealPlanning WeeklyShop",
+    "shop": "GroceryShopping ShoppingTips SupermarketRun",
+    "family": "FamilyShopping SharedChores FamilyLife",
+    "money": "GroceryBudget HouseholdBudget BudgetPlanning",
+    "fast": "QuickAdd WeeklyEssentials ShoppingTips",
+    "offline": "OfflineApps AndroidTips GroceryList",
+    "remind": "ShoppingReminder WeeklyRoutine GroceryRun",
+    "report": "ExpenseTracker GroceryBudget HouseholdSpending",
+    "life": "MarketDay FamilyMeals GroceryShopping",
+    "ui": "AndroidDesign AppPreview GroceryPlanner"
+  },
+  "commonTags": [
+    "SmartFamilyGroceryList",
+    "GroceryShoppingIndia"
+  ],
+  "schedule": [
+    "F01",
+    "S01",
+    "T01",
+    "C1",
+    "R01",
+    "F02",
+    "F03",
+    "T02",
+    "F04",
+    "S02",
+    "F05",
+    "R02",
+    "F06",
+    "C2",
+    "T03",
+    "F07",
+    "S03",
+    "F08",
+    "R03",
+    "F09",
+    "F10",
+    "T04",
+    "F11",
+    "R04",
+    "C3",
+    "F12",
+    "F13",
+    "S04",
+    "F14",
+    "R05",
+    "S05",
+    "T05",
+    "F15"
+  ],
+  "entries": [
+    {
+      "id": "F01",
+      "folder": "feed_posts",
+      "file": "01_app_launch.png",
+      "title": "Android launch preview",
+      "layout": "scene",
+      "theme": "pine",
+      "screens": [],
+      "art": [
+        "cart"
+      ],
+      "headline": "A fresh take on|grocery day.",
+      "support": "Plan the list. Check the prices. Track the bill.",
+      "cta": "Follow for launch day",
+      "caption": "🛒 What if your weekly list could also tell you what the trip might cost? Smart Family Grocery List brings planning and spending together. Coming soon to Android.",
+      "topic": "launch"
+    },
+    {
+      "id": "F02",
+      "folder": "feed_posts",
+      "file": "02_app_introduction.png",
+      "title": "Meet your grocery planner",
+      "layout": "duo",
+      "theme": "cream",
+      "screens": [
+        "lists",
+        "budget"
+      ],
+      "art": [
+        "tomato",
+        "carrots"
+      ],
+      "headline": "From shopping list|to monthly budget.",
+      "support": "Plan each trip and see what you have left to spend.",
+      "cta": "Share this first look",
+      "caption": "Two quick checks before you leave home. What do we need, and how much is left this month? Keep both answers handy in Smart Family Grocery List.",
+      "topic": "intro"
+    },
+    {
+      "id": "F03",
+      "folder": "feed_posts",
+      "file": "03_feature_highlight.png",
+      "title": "Shopping mode",
+      "layout": "side",
+      "theme": "mint",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "basket"
+      ],
+      "headline": "Tick it off|as you|shop.",
+      "support": "See what’s left and watch the total change as you fill your basket.",
+      "cta": "Save this tip",
+      "caption": "🥕 Six items in the basket, eight to go. Shopping mode groups groceries by category and keeps a running total as you check them off.",
+      "topic": "shop"
+    },
+    {
+      "id": "F04",
+      "folder": "feed_posts",
+      "file": "04_monthly_budget.png",
+      "title": "Monthly grocery budget",
+      "layout": "stage",
+      "theme": "teal",
+      "screens": [
+        "budget"
+      ],
+      "art": [
+        "pear",
+        "orange"
+      ],
+      "headline": "How much is|left this month?",
+      "support": "Set a limit and see what’s left after each saved expense.",
+      "cta": "Share with your shopping partner",
+      "caption": "The list for your next trip is still a plan. Only saved expenses count toward your monthly budget, so you can price out the weekend shop before you spend.",
+      "topic": "money"
+    },
+    {
+      "id": "F05",
+      "folder": "feed_posts",
+      "file": "05_quick_add.png",
+      "title": "Quick Add and favorites",
+      "layout": "sideR",
+      "theme": "butter",
+      "screens": [
+        "favorites"
+      ],
+      "art": [
+        "bananas"
+      ],
+      "headline": "Milk. Eggs.|The usual.",
+      "support": "Add your regulars from Favorites instead of typing them again.",
+      "cta": "Tag your breakfast buddy",
+      "caption": "🍌 Some things make the list every single week. Star your go-to groceries, then add them back from Quick Add when it’s time to restock.",
+      "topic": "fast"
+    },
+    {
+      "id": "F06",
+      "folder": "feed_posts",
+      "file": "06_problem_solution.png",
+      "title": "A reminder for the essentials",
+      "layout": "problem",
+      "theme": "peach",
+      "screens": [
+        "reminders"
+      ],
+      "art": [
+        "milk",
+        "bread"
+      ],
+      "headline": "“Did we get|the milk?”",
+      "support": "Set a shopping reminder before the carton runs out.",
+      "cta": "Send this to the milk shopper",
+      "caption": "🥛 You remember the milk just as you turn the key in the front door. A repeating reminder can give tomorrow’s shopping trip a better start.",
+      "topic": "remind"
+    },
+    {
+      "id": "F07",
+      "folder": "feed_posts",
+      "file": "07_five_benefits.png",
+      "title": "Five useful grocery habits",
+      "layout": "receipt",
+      "theme": "pine",
+      "screens": [],
+      "art": [
+        "tomato",
+        "bread"
+      ],
+      "headline": "Five ways to|shop smarter.",
+      "support": "A little planning before the next grocery run.",
+      "cta": "Save the checklist",
+      "caption": "A calmer grocery run starts with a few repeatable habits. Pick one from this list and try it on your next trip.",
+      "topic": "intro",
+      "points": [
+        "Make a list for each shop",
+        "Reuse your favorite items",
+        "Assign items to family",
+        "Check prices as you shop",
+        "Review monthly spending"
+      ]
+    },
+    {
+      "id": "F08",
+      "folder": "feed_posts",
+      "file": "08_how_it_works.png",
+      "title": "A three-step shopping routine",
+      "layout": "steps",
+      "theme": "sky",
+      "screens": [],
+      "art": [
+        "bag",
+        "orange"
+      ],
+      "headline": "Plan it. Shop it.|Log it.",
+      "support": "From the first item to a saved expense.",
+      "cta": "Save these three steps",
+      "caption": "✍️ Enter quantities and prices at home. Update the list as you shop. At checkout, confirm the final amount so it appears in your history.",
+      "topic": "list",
+      "points": [
+        "List items and prices",
+        "Check items off in the shop",
+        "Confirm what you paid"
+      ]
+    },
+    {
+      "id": "F09",
+      "folder": "feed_posts",
+      "file": "09_dashboard.png",
+      "title": "Home dashboard",
+      "layout": "stage",
+      "theme": "lemon",
+      "screens": [
+        "dashboard"
+      ],
+      "art": [
+        "orange",
+        "tomato"
+      ],
+      "headline": "Before you|leave home.",
+      "support": "Check active lists and your grocery budget in one place.",
+      "cta": "Save this first look",
+      "caption": "Asha’s demo household has a few lists on the go. One look at Home shows what’s waiting to be bought and how much is left in the budget.",
+      "topic": "ui"
+    },
+    {
+      "id": "F10",
+      "folder": "feed_posts",
+      "file": "10_ui_showcase.png",
+      "title": "A closer look at the app",
+      "layout": "duo",
+      "theme": "pine",
+      "screens": [
+        "favorites",
+        "shopping"
+      ],
+      "art": [
+        "carrots",
+        "tomato"
+      ],
+      "headline": "Pick your staples.|See your progress.",
+      "support": "A closer look at Quick Add and shopping mode.",
+      "cta": "Save this app preview",
+      "caption": "Start with a favorite, finish with a checkmark. Here’s a look at the two screens you might use most on a Saturday morning.",
+      "topic": "ui"
+    },
+    {
+      "id": "F11",
+      "folder": "feed_posts",
+      "file": "11_daily_life.png",
+      "title": "One household, different errands",
+      "layout": "scene",
+      "theme": "cream",
+      "screens": [],
+      "art": [
+        "market"
+      ],
+      "headline": "You grab fruit.|I’ll get the bread.",
+      "support": "Assign items to family profiles and share a text copy.",
+      "cta": "Tag your shopping partner",
+      "caption": "🍊 The fruit stall is on your way home and the bakery is on theirs. Assign the items to family profiles on your phone, then send a copy of the list.",
+      "topic": "life"
+    },
+    {
+      "id": "F12",
+      "folder": "feed_posts",
+      "file": "12_convenience.png",
+      "title": "A list for each shop",
+      "layout": "side",
+      "theme": "peach",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "bread"
+      ],
+      "headline": "One shop.|One list.",
+      "support": "Keep the kirana run separate from Sunday brunch.",
+      "cta": "Save this idea",
+      "caption": "Rice and dal for the pantry. Fruit and bread for Sunday. Give each trip a separate list so you can see its progress and estimate at a glance.",
+      "topic": "list"
+    },
+    {
+      "id": "F13",
+      "folder": "feed_posts",
+      "file": "13_offline_privacy.png",
+      "title": "Offline shopping without an account",
+      "layout": "sideR",
+      "theme": "mint",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "orange"
+      ],
+      "headline": "No signal?|Still on|the list.",
+      "support": "Use local lists offline without creating an account.",
+      "cta": "Share this offline tip",
+      "caption": "📵 A patchy connection in the supermarket doesn’t stop a local grocery list. Check items off offline, with no sign-in required. If you choose family sync in a supported build, linked changes can upload when you reconnect.",
+      "topic": "offline"
+    },
+    {
+      "id": "F14",
+      "folder": "feed_posts",
+      "file": "14_android_preview.png",
+      "title": "Google Play prelaunch announcement",
+      "layout": "stage",
+      "theme": "butter",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "basket",
+        "pear"
+      ],
+      "headline": "Coming soon|to Android.",
+      "support": "A place for your grocery lists, receipts and budget.",
+      "cta": "Follow for the launch update",
+      "caption": "📱 Getting ready for our Android launch. We’ll share the Google Play link once it’s live. What’s the first grocery you’d add?",
+      "topic": "launch"
+    },
+    {
+      "id": "F15",
+      "folder": "feed_posts",
+      "file": "15_download_preview.png",
+      "title": "Follow for the download link",
+      "layout": "promo",
+      "theme": "mint",
+      "screens": [],
+      "art": [
+        "orange",
+        "tomato",
+        "basket",
+        "bread"
+      ],
+      "headline": "Your next shop|starts here.",
+      "support": "Smart Family Grocery List is coming soon to Android.",
+      "cta": "Follow for the download link",
+      "caption": "From the first pantry check to the final bill, keep your grocery trip together. Follow along for the official download link when the app launches.",
+      "topic": "launch"
+    },
+    {
+      "id": "S01",
+      "folder": "square_posts",
+      "file": "01_app_introduction.png",
+      "title": "Meet Smart Family Grocery List",
+      "layout": "side",
+      "theme": "lemon",
+      "screens": [
+        "dashboard"
+      ],
+      "art": [
+        "basket"
+      ],
+      "headline": "Meet your|grocery|planner.",
+      "support": "Lists and budgets in one Android app.",
+      "cta": "Follow for updates",
+      "caption": "🧺 Before heading out, take a look at what’s left on the list and what’s left in the budget. Here’s your first peek at Home.",
+      "topic": "intro"
+    },
+    {
+      "id": "S02",
+      "folder": "square_posts",
+      "file": "02_key_feature.png",
+      "title": "Plan by grocery category",
+      "layout": "sideR",
+      "theme": "pine",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "carrots"
+      ],
+      "headline": "Fruit first.|Veg next.",
+      "support": "Shop by category and tick off each find.",
+      "cta": "Save this shopping tip",
+      "caption": "Walk past the produce section once. See the fruit and veg on your list together, with the quantities you need.",
+      "topic": "shop"
+    },
+    {
+      "id": "S03",
+      "folder": "square_posts",
+      "file": "03_benefits.png",
+      "title": "Planning essentials",
+      "layout": "steps",
+      "theme": "cream",
+      "screens": [],
+      "art": [
+        "tomato",
+        "pear"
+      ],
+      "headline": "A little less|to remember.",
+      "support": "Three things to get out of your head.",
+      "cta": "Save for the weekend",
+      "caption": "📝 Put the regulars in Favorites, assign the bread run and set a restock reminder. That leaves a little more room for the rest of your day.",
+      "topic": "family",
+      "points": [
+        "Favorite your usual items",
+        "Assign the bread run",
+        "Set a restock reminder"
+      ]
+    },
+    {
+      "id": "S04",
+      "folder": "square_posts",
+      "file": "04_app_launch.png",
+      "title": "Android sneak peek",
+      "layout": "scene",
+      "theme": "peach",
+      "screens": [],
+      "art": [
+        "market"
+      ],
+      "headline": "Grocery day,|together.",
+      "support": "Plan your household shop. Coming soon to Android.",
+      "cta": "Follow the launch",
+      "caption": "A short list for the corner shop or a whole week of groceries? Smart Family Grocery List is coming to Android for both kinds of trip.",
+      "topic": "launch"
+    },
+    {
+      "id": "S05",
+      "folder": "square_posts",
+      "file": "05_download_promotion.png",
+      "title": "Download announcement preview",
+      "layout": "side",
+      "theme": "teal",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "bag"
+      ],
+      "headline": "Make room|for your|next list.",
+      "support": "Coming soon to Android.",
+      "cta": "Follow for the link",
+      "caption": "A shopping list you can take into the store even when the signal drops. We’ll post the official download link when it’s ready.",
+      "topic": "launch"
+    },
+    {
+      "id": "C101",
+      "folder": "carousels/discover_app",
+      "file": "01_hook.png",
+      "title": "Discover the app",
+      "layout": "scene",
+      "theme": "pine",
+      "screens": [],
+      "art": [
+        "cart"
+      ],
+      "headline": "What’s missing|from your list?",
+      "support": "A grocery plan can include the price tag, too.",
+      "cta": "Swipe to find out",
+      "caption": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.",
+      "topic": "intro"
+    },
+    {
+      "id": "C102",
+      "folder": "carousels/discover_app",
+      "file": "02_problem.png",
+      "title": "The forgotten essential",
+      "layout": "arrange",
+      "theme": "butter",
+      "screens": [],
+      "art": [
+        "carrots",
+        "tomato",
+        "bread"
+      ],
+      "headline": "All that shopping.|Still no milk.",
+      "support": "A mental list gets crowded fast when everyone needs something.",
+      "cta": "See a simpler way",
+      "caption": "You remembered the tomatoes and the bread, then spotted the empty carton at breakfast. Sound familiar?",
+      "topic": "life"
+    },
+    {
+      "id": "C103",
+      "folder": "carousels/discover_app",
+      "file": "03_solution.png",
+      "title": "A list for every occasion",
+      "layout": "side",
+      "theme": "cream",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "bag"
+      ],
+      "headline": "Give each|trip its|own list.",
+      "support": "Separate the weekly shop from a quick pantry refill.",
+      "cta": "See what else fits",
+      "caption": "Keep Sunday brunch and household essentials on separate lists. Each gets its own progress count and price estimate.",
+      "topic": "list"
+    },
+    {
+      "id": "C104",
+      "folder": "carousels/discover_app",
+      "file": "04_features.png",
+      "title": "See the estimate and the total",
+      "layout": "duo",
+      "theme": "mint",
+      "screens": [
+        "shopping",
+        "budget"
+      ],
+      "art": [
+        "carrots",
+        "orange"
+      ],
+      "headline": "Check off items.|Check the cost.",
+      "support": "Compare your running total with the plan, then log the bill.",
+      "cta": "See the bigger picture",
+      "caption": "🥦 Update a price in the aisle and check the item off. Confirm the final expense to include it in your budget.",
+      "topic": "shop"
+    },
+    {
+      "id": "C105",
+      "folder": "carousels/discover_app",
+      "file": "05_benefits.png",
+      "title": "Review your grocery spending",
+      "layout": "sideR",
+      "theme": "peach",
+      "screens": [
+        "reports"
+      ],
+      "art": [
+        "tomato"
+      ],
+      "headline": "Where did|the money|go?",
+      "support": "Compare four months and see spending by category.",
+      "cta": "One more swipe",
+      "caption": "A chart makes it easier to spot which grocery categories took the biggest share of the month.",
+      "topic": "report"
+    },
+    {
+      "id": "C106",
+      "folder": "carousels/discover_app",
+      "file": "06_cta.png",
+      "title": "Save the app preview",
+      "layout": "scene",
+      "theme": "pine",
+      "screens": [],
+      "art": [
+        "market"
+      ],
+      "headline": "Bring everyone|into the plan.",
+      "support": "Smart Family Grocery List is coming soon to Android.",
+      "cta": "Follow for launch news",
+      "caption": "Ready for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.",
+      "topic": "launch"
+    },
+    {
+      "id": "C201",
+      "folder": "carousels/how_it_works",
+      "file": "01_intro.png",
+      "title": "How it works",
+      "layout": "stage",
+      "theme": "teal",
+      "screens": [
+        "dashboard"
+      ],
+      "art": [
+        "basket",
+        "bread"
+      ],
+      "headline": "From first item|to final bill.",
+      "support": "Take a grocery trip in four simple steps.",
+      "cta": "Swipe to get started",
+      "caption": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.",
+      "topic": "list"
+    },
+    {
+      "id": "C202",
+      "folder": "carousels/how_it_works",
+      "file": "02_getting_started.png",
+      "title": "Step 1 · Set up",
+      "layout": "sideR",
+      "theme": "cream",
+      "screens": [
+        "family"
+      ],
+      "art": [
+        "pear"
+      ],
+      "headline": "Start with|your home.",
+      "support": "Choose a household name and add local family profiles.",
+      "cta": "Next up, the list",
+      "caption": "Choose a display name and household currency. Add a local profile for each person who helps with shopping. No account is needed for this step.",
+      "topic": "family",
+      "step": 1
+    },
+    {
+      "id": "C203",
+      "folder": "carousels/how_it_works",
+      "file": "03_primary_action.png",
+      "title": "Step 2 · Add groceries",
+      "layout": "stage",
+      "theme": "mint",
+      "screens": [
+        "favorites"
+      ],
+      "art": [
+        "milk",
+        "bananas"
+      ],
+      "headline": "Build your|weekly list.",
+      "support": "Add the basics from Quick Add and adjust quantities.",
+      "cta": "Head to the shop",
+      "caption": "🥛 Two litres of milk this week? Bring back a favorite and change the amount to match the plan.",
+      "topic": "fast",
+      "step": 2
+    },
+    {
+      "id": "C204",
+      "folder": "carousels/how_it_works",
+      "file": "04_secondary_action.png",
+      "title": "Step 3 · Shop",
+      "layout": "side",
+      "theme": "sky",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "carrots"
+      ],
+      "headline": "Tick off|each item.",
+      "support": "Update prices as you go and confirm your purchase at checkout.",
+      "cta": "See the result",
+      "caption": "That bunch of bananas costs more today. Change the price before you check out so the receipt reflects what you actually paid.",
+      "topic": "shop",
+      "step": 3
+    },
+    {
+      "id": "C205",
+      "folder": "carousels/how_it_works",
+      "file": "05_results.png",
+      "title": "Step 4 · Review",
+      "layout": "duo",
+      "theme": "butter",
+      "screens": [
+        "budget",
+        "reports"
+      ],
+      "art": [
+        "tomato",
+        "bread"
+      ],
+      "headline": "See what|you spent.",
+      "support": "Review the month’s balance and compare categories.",
+      "cta": "Save the routine",
+      "caption": "Each saved purchase feeds the monthly view. Look at what’s left, then compare spending across categories in Reports.",
+      "topic": "report",
+      "step": 4
+    },
+    {
+      "id": "C206",
+      "folder": "carousels/how_it_works",
+      "file": "06_cta.png",
+      "title": "Keep the walkthrough",
+      "layout": "steps",
+      "theme": "teal",
+      "screens": [],
+      "art": [
+        "orange",
+        "tomato"
+      ],
+      "headline": "Ready for your|next shop?",
+      "support": "Here’s the short version. Android launch coming soon.",
+      "cta": "Save this walkthrough",
+      "caption": "Keep these steps for launch day. You can use local lists offline from the first trip.",
+      "topic": "launch",
+      "points": [
+        "Name your household",
+        "Make your list and shop",
+        "Save the bill and review it"
+      ]
+    },
+    {
+      "id": "C301",
+      "folder": "carousels/why_you_need_it",
+      "file": "01_hook.png",
+      "title": "Why you need it",
+      "layout": "scene",
+      "theme": "cream",
+      "screens": [],
+      "art": [
+        "market"
+      ],
+      "headline": "Can grocery day|feel easier?",
+      "support": "Four little changes for your next trip.",
+      "cta": "Swipe for the first one",
+      "caption": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.",
+      "topic": "life"
+    },
+    {
+      "id": "C302",
+      "folder": "carousels/why_you_need_it",
+      "file": "02_benefit_01.png",
+      "title": "Benefit 1 · Reuse staples",
+      "layout": "side",
+      "theme": "peach",
+      "screens": [
+        "favorites"
+      ],
+      "art": [
+        "milk"
+      ],
+      "headline": "Skip the|retyping.",
+      "support": "Keep regular groceries in Favorites for next time.",
+      "cta": "See the second tip",
+      "caption": "If milk, yogurt and eggs make the list every week, save them as favorites and bring them back with a tap.",
+      "topic": "fast"
+    },
+    {
+      "id": "C303",
+      "folder": "carousels/why_you_need_it",
+      "file": "03_benefit_02.png",
+      "title": "Benefit 2 · Share the errands",
+      "layout": "sideR",
+      "theme": "lemon",
+      "screens": [
+        "family"
+      ],
+      "art": [
+        "bag"
+      ],
+      "headline": "Know who’s|getting|what.",
+      "support": "Assign items to local profiles and send a text copy of the list.",
+      "cta": "On to the next tip",
+      "caption": "🥖 Give the bread run a name. Assign it to a family profile on your phone, then share the list as text.",
+      "topic": "family"
+    },
+    {
+      "id": "C304",
+      "folder": "carousels/why_you_need_it",
+      "file": "04_benefit_03.png",
+      "title": "Benefit 3 · Budget visibility",
+      "layout": "stage",
+      "theme": "pine",
+      "screens": [
+        "budget"
+      ],
+      "art": [
+        "orange",
+        "carrots"
+      ],
+      "headline": "Know when|you’re close.",
+      "support": "Choose when to get a grocery budget alert.",
+      "cta": "One last benefit",
+      "caption": "Set a monthly limit and pick your alert threshold. Allow Android notifications if you want a heads-up outside the app.",
+      "topic": "money"
+    },
+    {
+      "id": "C305",
+      "folder": "carousels/why_you_need_it",
+      "file": "05_benefit_04.png",
+      "title": "Benefit 4 · Offline access",
+      "layout": "side",
+      "theme": "mint",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "basket"
+      ],
+      "headline": "Keep your|list offline.",
+      "support": "Open local lists without a signal or an online account.",
+      "cta": "Bring it all together",
+      "caption": "The grocery aisle with no reception can still be a good place to shop. Your local lists work without mobile data.",
+      "topic": "offline"
+    },
+    {
+      "id": "C306",
+      "folder": "carousels/why_you_need_it",
+      "file": "06_cta.png",
+      "title": "Choose a favorite",
+      "layout": "arrange",
+      "theme": "cream",
+      "screens": [],
+      "art": [
+        "pear",
+        "orange",
+        "tomato"
+      ],
+      "headline": "What’s first|on your list?",
+      "support": "Favorites, family profiles, budget alerts or offline shopping?",
+      "cta": "Comment with your pick",
+      "caption": "Which feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.",
+      "topic": "launch"
+    },
+    {
+      "id": "T01",
+      "folder": "stories",
+      "file": "01_app_launch.png",
+      "title": "Story · Launch preview",
+      "layout": "scene",
+      "theme": "pine",
+      "screens": [],
+      "art": [
+        "cart"
+      ],
+      "headline": "A fresh start|for grocery day.",
+      "support": "Your lists and monthly budget are coming together on Android.",
+      "cta": "Follow for launch news",
+      "caption": "A first look at Smart Family Grocery List. Coming soon for your next grocery run. 🛒",
+      "topic": "launch"
+    },
+    {
+      "id": "T02",
+      "folder": "stories",
+      "file": "02_feature_spotlight.png",
+      "title": "Story · Shopping mode",
+      "layout": "stage",
+      "theme": "lemon",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "carrots",
+        "tomato"
+      ],
+      "headline": "What’s still|on the list?",
+      "support": "See what’s left as you check off each item.",
+      "cta": "Share this preview",
+      "caption": "Fresh fruit first, veggies next. Shopping mode keeps the progress count and your running total in view.",
+      "topic": "shop"
+    },
+    {
+      "id": "T03",
+      "folder": "stories",
+      "file": "03_problem_solution.png",
+      "title": "Story · Restock reminders",
+      "layout": "side",
+      "theme": "peach",
+      "screens": [
+        "reminders"
+      ],
+      "art": [
+        "milk"
+      ],
+      "headline": "Last drop|of milk?",
+      "support": "Schedule a reminder for your next refill.",
+      "cta": "Reply with your essential",
+      "caption": "🥛 Are you always down to the last drop? Pick a day and time for a recurring shopping reminder.",
+      "topic": "remind"
+    },
+    {
+      "id": "T04",
+      "folder": "stories",
+      "file": "04_benefits.png",
+      "title": "Story · Three ways to plan",
+      "layout": "steps",
+      "theme": "mint",
+      "screens": [],
+      "art": [
+        "bread",
+        "tomato"
+      ],
+      "headline": "Plan once.|Reuse more.",
+      "support": "Three shortcuts for the weekly shop.",
+      "cta": "Save these ideas",
+      "caption": "Turn a previous receipt into a fresh list, bring back a favorite or schedule a weekly nudge. What would you try?",
+      "topic": "fast",
+      "points": [
+        "Reuse a past receipt",
+        "Add a favorite in a tap",
+        "Repeat a weekly reminder"
+      ]
+    },
+    {
+      "id": "T05",
+      "folder": "stories",
+      "file": "05_download_preview.png",
+      "title": "Story · Launch link preview",
+      "layout": "duo",
+      "theme": "teal",
+      "screens": [
+        "lists",
+        "budget"
+      ],
+      "art": [
+        "orange",
+        "pear"
+      ],
+      "headline": "Your next list|is taking shape.",
+      "support": "Smart Family Grocery List is coming soon to Android.",
+      "cta": "Follow for the download link",
+      "caption": "A place to plan the trip and record the bill. Watch this space for the official Android link.",
+      "topic": "launch"
+    },
+    {
+      "id": "R01",
+      "folder": "reel_covers",
+      "file": "01_app_tour.png",
+      "title": "Reel · First look",
+      "layout": "cover",
+      "theme": "butter",
+      "screens": [
+        "dashboard"
+      ],
+      "art": [
+        "basket",
+        "orange"
+      ],
+      "headline": "Your grocery|day in one app.",
+      "support": "A first look at the Home screen.",
+      "cta": "Follow for the tour",
+      "caption": "👀 A quick look at Home, from your active shopping lists to the amount remaining this month.",
+      "topic": "ui"
+    },
+    {
+      "id": "R02",
+      "folder": "reel_covers",
+      "file": "02_shopping_mode.png",
+      "title": "Reel · In the aisle",
+      "layout": "cover",
+      "theme": "pine",
+      "screens": [
+        "shopping"
+      ],
+      "art": [
+        "tomato",
+        "carrots"
+      ],
+      "headline": "Shop it.|Tick it off.",
+      "support": "Check prices and track your basket.",
+      "cta": "Save this grocery tip",
+      "caption": "How much is in your basket so far? Compare the running purchase total with your estimate before you reach the till.",
+      "topic": "shop"
+    },
+    {
+      "id": "R03",
+      "folder": "reel_covers",
+      "file": "03_monthly_budget.png",
+      "title": "Reel · Monthly budget",
+      "layout": "cover",
+      "theme": "mint",
+      "screens": [
+        "budget"
+      ],
+      "art": [
+        "pear",
+        "bread"
+      ],
+      "headline": "Where’s my|budget going?",
+      "support": "See the month’s balance at a glance.",
+      "cta": "Share with a budget buddy",
+      "caption": "💚 How much of the grocery budget is left? Open the month’s totals to check before planning another trip.",
+      "topic": "money"
+    },
+    {
+      "id": "R04",
+      "folder": "reel_covers",
+      "file": "04_quick_add.png",
+      "title": "Reel · Quick Add",
+      "layout": "cover",
+      "theme": "peach",
+      "screens": [
+        "favorites"
+      ],
+      "art": [
+        "bananas",
+        "milk"
+      ],
+      "headline": "Your favorites,|in a tap.",
+      "support": "Give repeat groceries a shortcut.",
+      "cta": "Save for your next list",
+      "caption": "When you shop for the same breakfast every week, Quick Add gives those ingredients a head start.",
+      "topic": "fast"
+    },
+    {
+      "id": "R05",
+      "folder": "reel_covers",
+      "file": "05_offline_shopping.png",
+      "title": "Reel · Shopping offline",
+      "layout": "cover",
+      "theme": "teal",
+      "screens": [
+        "lists"
+      ],
+      "art": [
+        "bag",
+        "tomato"
+      ],
+      "headline": "No Wi-Fi?|Go shopping.",
+      "support": "Open your local grocery list offline.",
+      "cta": "Follow for launch day",
+      "caption": "📵 Keep a local list handy on your phone. It works without an internet connection or an account. Coming soon to Android.",
+      "topic": "offline"
+    }
+  ]
+}

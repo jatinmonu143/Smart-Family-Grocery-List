@@ -1,10 +1,12 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:grocerylist/app.dart';
 import 'package:grocerylist/core/database.dart';
 import 'package:grocerylist/core/domain.dart';
 import 'package:grocerylist/core/repository.dart';
+import 'package:grocerylist/core/sync.dart';
 import 'package:grocerylist/core/theme.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
@@ -69,6 +71,84 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('No matching items.'), findsOneWidget);
   });
+  testWidgets('privacy policy opens without a local household', (tester) async {
+    await tester.runAsync(() async {
+      await r.resetLocal();
+      b = await r.read();
+    });
+    expect(b.ready, isFalse);
+    await tester.pumpWidget(provide(const GroceryApp(platform: false)));
+    await tester.pumpAndSettle();
+    GoRouter.of(tester.element(find.text('Next'))).go('/setup');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Privacy policy'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Who is responsible'), findsOneWidget);
+    expect(await tester.runAsync(() async => (await r.read()).ready), isFalse);
+  });
+  if (Cloud.configured) {
+    setUp(() => FlutterSecureStorage.setMockInitialValues({}));
+    testWidgets('declining family sync keeps the household local', (
+      tester,
+    ) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = const Size(360, 640);
+      FlutterSecureStorage.setMockInitialValues({
+        'session': '{"uid":"test-member"}',
+      });
+      await tester.pumpWidget(provide(const GroceryApp(platform: false)));
+      await tester.pumpAndSettle();
+      final router = GoRouter.of(tester.element(find.text('Home')));
+      for (final (path, label) in [
+        ('/account', 'Enable family sync'),
+        ('/invite', 'Join household'),
+      ]) {
+        router.go(path);
+        await tester.pumpAndSettle();
+        await tester.scrollUntilVisible(
+          find.text(label),
+          220,
+          scrollable: find.byType(Scrollable).first,
+        );
+        await tester.tap(find.text(label));
+        await tester.pumpAndSettle();
+        expect(find.textContaining('including viewers'), findsOneWidget);
+        expect(find.textContaining('in the background'), findsOneWidget);
+        await tester.tap(find.text('Cancel'));
+        await tester.pumpAndSettle();
+        expect(
+          await tester.runAsync(() async => (await r.read()).linked),
+          isFalse,
+        );
+      }
+    });
+  }
+  testWidgets('privacy policy works from setup, More and account', (
+    tester,
+  ) async {
+    await tester.pumpWidget(provide(const GroceryApp(platform: false)));
+    await tester.pumpAndSettle();
+    final router = GoRouter.of(tester.element(find.text('Home')));
+    for (final path in ['/setup', '/more', '/account']) {
+      router.go(path);
+      await tester.pumpAndSettle();
+      final policy = find.text('Privacy policy');
+      await tester.scrollUntilVisible(
+        policy,
+        280,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.tap(policy);
+      await tester.pumpAndSettle();
+      expect(
+        find.textContaining('Smart Family Grocery List · Android'),
+        findsOneWidget,
+      );
+      expect(find.textContaining('Who is responsible'), findsOneWidget);
+      router.pop();
+      await tester.pumpAndSettle();
+    }
+  });
   testWidgets('quantity controls and calculated total', (tester) async {
     await tester.pumpWidget(
       provide(
@@ -109,6 +189,7 @@ void main() {
         'settings',
         'appearance',
         'help',
+        'privacy',
         'reminders',
         'reminder',
         'calendar',

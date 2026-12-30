@@ -1,0 +1,38 @@
+{
+  "C1": {
+    "title": "Discover the app",
+    "caption": "🛒 A list tells you what to buy. Add quantities and prices and it can also show what you might spend. Swipe through a grocery run with Smart Family Grocery List.\n\nReady for a grocery list that fits the whole household? Share this preview with whoever usually asks what’s for dinner.\n\nFollow for launch news.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryPlanning #HouseholdTips #ShoppingList #MarketDay",
+    "slides": [
+      "carousels/discover_app/01_hook.png",
+      "carousels/discover_app/02_problem.png",
+      "carousels/discover_app/03_solution.png",
+      "carousels/discover_app/04_features.png",
+      "carousels/discover_app/05_benefits.png",
+      "carousels/discover_app/06_cta.png"
+    ]
+  },
+  "C2": {
+    "title": "How it works",
+    "caption": "🍎 What happens between “we need apples” and a saved grocery bill? Follow this walkthrough from setting up a household to reviewing the month.\n\nKeep these steps for launch day. You can use local lists offline from the first trip.\n\nSave this walkthrough.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #GroceryList #MealPlanning #WeeklyShop #FamilyShopping",
+    "slides": [
+      "carousels/how_it_works/01_intro.png",
+      "carousels/how_it_works/02_getting_started.png",
+      "carousels/how_it_works/03_primary_action.png",
+      "carousels/how_it_works/04_secondary_action.png",
+      "carousels/how_it_works/05_results.png",
+      "carousels/how_it_works/06_cta.png"
+    ]
+  },
+  "C3": {
+    "title": "Why you need it",
+    "caption": "🍅 Rewriting the same list, forgetting the milk, guessing at the till. Here are four ways a little planning can help.\n\nWhich feature would you use first? Tell us below and follow for the Android launch of Smart Family Grocery List.\n\nComment with your pick.\n\n#SmartFamilyGroceryList #GroceryShoppingIndia #MarketDay #FamilyMeals #GroceryShopping #QuickAdd",
+    "slides": [
+      "carousels/why_you_need_it/01_hook.png",
+      "carousels/why_you_need_it/02_benefit_01.png",
+      "carousels/why_you_need_it/03_benefit_02.png",
+      "carousels/why_you_need_it/04_benefit_03.png",
+      "carousels/why_you_need_it/05_benefit_04.png",
+      "carousels/why_you_need_it/06_cta.png"
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "F01": {
+    "headline": "Kirana shopping,|naye andaaz mein.",
+    "support": "List banao, daam dekho aur kharcha track karo.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Kirana shopping, naye andaaz mein. List banao, daam dekho aur kharcha track karo.",
+    "title": "Kirana shopping, naye andaaz mein."
+  },
+  "F02": {
+    "headline": "List se lekar|budget tak.",
+    "support": "Har trip plan karo aur bacha hua budget dekho.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 List se lekar budget tak. Har trip plan karo aur bacha hua budget dekho.",
+    "title": "List se lekar budget tak."
+  },
+  "F03": {
+    "headline": "Samaan liya?|Tick karo.",
+    "support": "Basket bharte hi total check karte jao.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Samaan liya? Tick karo. Basket bharte hi total check karte jao.",
+    "title": "Samaan liya? Tick karo."
+  },
+  "F04": {
+    "headline": "Is mahine|kitna bacha?",
+    "support": "Budget set karo aur har bill ke baad balance dekho.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Is mahine kitna bacha? Budget set karo aur har bill ke baad balance dekho.",
+    "title": "Is mahine kitna bacha?"
+  },
+  "F05": {
+    "headline": "Doodh, ande|aur bread.",
+    "support": "Favorites se apne regular items phir se jodo.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Doodh, ande aur bread. Favorites se apne regular items phir se jodo.",
+    "title": "Doodh, ande aur bread."
+  },
+  "F06": {
+    "headline": "Doodh lana|bhool gaye?",
+    "support": "Carton khaali hone se pehle reminder lagao.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Doodh lana bhool gaye? Carton khaali hone se pehle reminder lagao.",
+    "title": "Doodh lana bhool gaye?"
+  },
+  "F07": {
+    "headline": "Shopping ke|paanch tips.",
+    "support": "Agli grocery trip se pehle ye ideas try karo.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Shopping ke paanch tips. Agli grocery trip se pehle ye ideas try karo.",
+    "title": "Shopping ke paanch tips.",
+    "points": [
+      "Har dukaan ki list banao",
+      "Favorites phir se jodo",
+      "Ghar mein kaam baanto",
+      "Daam check karo",
+      "Mahine ka kharcha dekho"
+    ]
+  },
+  "F08": {
+    "headline": "List banao.|Kharcha likho.",
+    "support": "Pehle item se final bill tak, sirf teen steps.",
+    "cta": "Save kar lo",
+    "caption": "🛒 List banao. Kharcha likho. Pehle item se final bill tak, sirf teen steps.",
+    "title": "List banao. Kharcha likho.",
+    "points": [
+      "Items aur daam likho",
+      "Samaan lekar tick karo",
+      "Final amount save karo"
+    ]
+  },
+  "F09": {
+    "headline": "Ghar se nikalne|se pehle.",
+    "support": "Lists aur budget ek jagah check karo.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Ghar se nikalne se pehle. Lists aur budget ek jagah check karo.",
+    "title": "Ghar se nikalne se pehle."
+  },
+  "F10": {
+    "headline": "Pehle chuno.|Phir tick karo.",
+    "support": "Quick Add aur shopping mode ki ek jhalak.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Pehle chuno. Phir tick karo. Quick Add aur shopping mode ki ek jhalak.",
+    "title": "Pehle chuno. Phir tick karo."
+  },
+  "F11": {
+    "headline": "Tum phal lao.|Main bread laaun?",
+    "support": "Kaam baanto aur list ki copy message mein bhejo.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Tum phal lao. Main bread laaun? Kaam baanto aur list ki copy message mein bhejo.",
+    "title": "Tum phal lao. Main bread laaun?"
+  },
+  "F12": {
+    "headline": "Har dukaan|ki apni list.",
+    "support": "Kirana aur Sunday brunch ki lists alag rakho.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Har dukaan ki apni list. Kirana aur Sunday brunch ki lists alag rakho.",
+    "title": "Har dukaan ki apni list."
+  },
+  "F13": {
+    "headline": "Net nahi?|List hai.",
+    "support": "Bina account banaye apni local list offline kholo.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Net nahi? List hai. Bina account banaye apni local list offline kholo.",
+    "title": "Net nahi? List hai."
+  },
+  "F14": {
+    "headline": "Android par|jald aa raha hai.",
+    "support": "Lists, bills aur budget ek jagah.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Android par jald aa raha hai. Lists, bills aur budget ek jagah.",
+    "title": "Android par jald aa raha hai."
+  },
+  "F15": {
+    "headline": "Agli shopping|yahin se shuru.",
+    "support": "Grocery planning ke liye naya Android app jald aa raha hai.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Agli shopping yahin se shuru. Grocery planning ke liye naya Android app jald aa raha hai.",
+    "title": "Agli shopping yahin se shuru."
+  },
+  "S01": {
+    "headline": "Aapka naya|grocery|planner.",
+    "support": "List aur budget ek Android app mein.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Aapka naya grocery planner. List aur budget ek Android app mein.",
+    "title": "Aapka naya grocery planner."
+  },
+  "S02": {
+    "headline": "Pehle phal.|Phir sabzi.",
+    "support": "Category se chuno aur tick karo.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Pehle phal. Phir sabzi. Category se chuno aur tick karo.",
+    "title": "Pehle phal. Phir sabzi."
+  },
+  "S03": {
+    "headline": "Ab yaad rakhna|hua aasaan.",
+    "support": "Shuruaat in teen kaamon se karo.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Ab yaad rakhna hua aasaan. Shuruaat in teen kaamon se karo.",
+    "title": "Ab yaad rakhna hua aasaan.",
+    "points": [
+      "Favorites chuno",
+      "Bread ka kaam baanto",
+      "Reminder lagao"
+    ]
+  },
+  "S04": {
+    "headline": "Ghar ki shopping|saath mein.",
+    "support": "Apni family ki list banao. Jald Android par.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Ghar ki shopping saath mein. Apni family ki list banao. Jald Android par.",
+    "title": "Ghar ki shopping saath mein."
+  },
+  "S05": {
+    "headline": "Nayi list|ke liye|taiyaar?",
+    "support": "Jald Android par.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Nayi list ke liye taiyaar? Jald Android par.",
+    "title": "Nayi list ke liye taiyaar?"
+  },
+  "C101": {
+    "headline": "List mein|kya reh gaya?",
+    "support": "Shopping se pehle daam ka andaaza lagao.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 List mein kya reh gaya? Shopping se pehle daam ka andaaza lagao.",
+    "title": "List mein kya reh gaya?"
+  },
+  "C102": {
+    "headline": "Itna sab liya.|Doodh reh gaya.",
+    "support": "Sabki baatein yaad rakhna mushkil hai.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Itna sab liya. Doodh reh gaya. Sabki baatein yaad rakhna mushkil hai.",
+    "title": "Itna sab liya. Doodh reh gaya."
+  },
+  "C103": {
+    "headline": "Har trip ki|alag list.",
+    "support": "Hafte ka rashan aur chhoti shopping alag rakho.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Har trip ki alag list. Hafte ka rashan aur chhoti shopping alag rakho.",
+    "title": "Har trip ki alag list."
+  },
+  "C104": {
+    "headline": "Tick karo.|Total dekho.",
+    "support": "Estimate se compare karke final bill save karo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Tick karo. Total dekho. Estimate se compare karke final bill save karo.",
+    "title": "Tick karo. Total dekho."
+  },
+  "C105": {
+    "headline": "Paise kahan|kharch hue?",
+    "support": "Chaar mahine compare karo aur category ka kharcha dekho.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Paise kahan kharch hue? Chaar mahine compare karo aur category ka kharcha dekho.",
+    "title": "Paise kahan kharch hue?"
+  },
+  "C106": {
+    "headline": "Milkar banao|shopping ka plan.",
+    "support": "Ghar ki shopping ke liye jald Android par.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Milkar banao shopping ka plan. Ghar ki shopping ke liye jald Android par.",
+    "title": "Milkar banao shopping ka plan."
+  },
+  "C201": {
+    "headline": "Pehle item se|final bill tak.",
+    "support": "Chaar steps mein shopping ka plan samjho.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Pehle item se final bill tak. Chaar steps mein shopping ka plan samjho.",
+    "title": "Pehle item se final bill tak."
+  },
+  "C202": {
+    "headline": "Shuru karo|ghar se.",
+    "support": "Ghar ka naam chuno aur local profiles banao.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Shuru karo ghar se. Ghar ka naam chuno aur local profiles banao.",
+    "title": "Shuru karo ghar se."
+  },
+  "C203": {
+    "headline": "Hafte ki list|banao.",
+    "support": "Quick Add se samaan jodo aur quantity badlo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Hafte ki list banao. Quick Add se samaan jodo aur quantity badlo.",
+    "title": "Hafte ki list banao."
+  },
+  "C204": {
+    "headline": "Har item|tick karo.",
+    "support": "Daam update karo aur checkout par bill confirm karo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Har item tick karo. Daam update karo aur checkout par bill confirm karo.",
+    "title": "Har item tick karo."
+  },
+  "C205": {
+    "headline": "Is baar|kitna laga?",
+    "support": "Balance dekho aur categories compare karo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Is baar kitna laga? Balance dekho aur categories compare karo.",
+    "title": "Is baar kitna laga?"
+  },
+  "C206": {
+    "headline": "Agli shopping|ke liye ready?",
+    "support": "Teen baatein yaad rakho. Jald Android par.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Agli shopping ke liye ready? Teen baatein yaad rakho. Jald Android par.",
+    "title": "Agli shopping ke liye ready?",
+    "points": [
+      "Ghar ka naam chuno",
+      "List banao aur shop karo",
+      "Bill save karke dekho"
+    ]
+  },
+  "C301": {
+    "headline": "Shopping thodi|aasaan ho jaaye?",
+    "support": "Agli baar ye chaar ideas try karo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Shopping thodi aasaan ho jaaye? Agli baar ye chaar ideas try karo.",
+    "title": "Shopping thodi aasaan ho jaaye?"
+  },
+  "C302": {
+    "headline": "Phir se|kyun type|karein?",
+    "support": "Regular items ko Favorites mein rakho.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Phir se kyun type karein? Regular items ko Favorites mein rakho.",
+    "title": "Phir se kyun type karein?"
+  },
+  "C303": {
+    "headline": "Kaun kya|laayega?",
+    "support": "Profiles ko items do aur list ki copy bhejo.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Kaun kya laayega? Profiles ko items do aur list ki copy bhejo.",
+    "title": "Kaun kya laayega?"
+  },
+  "C304": {
+    "headline": "Budget ke|kareeb ho?",
+    "support": "Khud chuno ki alert kab mile.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Budget ke kareeb ho? Khud chuno ki alert kab mile.",
+    "title": "Budget ke kareeb ho?"
+  },
+  "C305": {
+    "headline": "Offline bhi|list kholo.",
+    "support": "Local list ke liye net ya account zaroori nahi.",
+    "cta": "Aage swipe karo",
+    "caption": "🛒 Offline bhi list kholo. Local list ke liye net ya account zaroori nahi.",
+    "title": "Offline bhi list kholo."
+  },
+  "C306": {
+    "headline": "Sabse pehle|kya chunoge?",
+    "support": "Favorites, family profiles, budget alerts ya offline list?",
+    "cta": "Apni pasand batao",
+    "caption": "🛒 Sabse pehle kya chunoge? Favorites, family profiles, budget alerts ya offline list?",
+    "title": "Sabse pehle kya chunoge?"
+  },
+  "T01": {
+    "headline": "Kirana shopping|ki nayi shuruaat.",
+    "support": "List aur monthly budget jald Android par.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Kirana shopping ki nayi shuruaat. List aur monthly budget jald Android par.",
+    "title": "Kirana shopping ki nayi shuruaat."
+  },
+  "T02": {
+    "headline": "List mein abhi|kya baaki hai?",
+    "support": "Tick karte jao aur bache hue items dekho.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 List mein abhi kya baaki hai? Tick karte jao aur bache hue items dekho.",
+    "title": "List mein abhi kya baaki hai?"
+  },
+  "T03": {
+    "headline": "Doodh bas|khatam?",
+    "support": "Agli refill ka reminder lagao.",
+    "cta": "Apni pasand batao",
+    "caption": "🛒 Doodh bas khatam? Agli refill ka reminder lagao.",
+    "title": "Doodh bas khatam?"
+  },
+  "T04": {
+    "headline": "Purani list|phir kaam aayegi.",
+    "support": "Hafte ki shopping ke teen shortcuts.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Purani list phir kaam aayegi. Hafte ki shopping ke teen shortcuts.",
+    "title": "Purani list phir kaam aayegi.",
+    "points": [
+      "Pichhle bill se list banao",
+      "Ek tap mein item jodo",
+      "Weekly reminder lagao"
+    ]
+  },
+  "T05": {
+    "headline": "Agli list ki|taiyaari shuru.",
+    "support": "Ghar ki shopping ke liye jald Android par.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Agli list ki taiyaari shuru. Ghar ki shopping ke liye jald Android par.",
+    "title": "Agli list ki taiyaari shuru."
+  },
+  "R01": {
+    "headline": "Poori shopping|ek app mein.",
+    "support": "Home screen ki pehli jhalak.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Poori shopping ek app mein. Home screen ki pehli jhalak.",
+    "title": "Poori shopping ek app mein."
+  },
+  "R02": {
+    "headline": "Kharido aur|tick karte jao.",
+    "support": "Daam check karo aur total dekho.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Kharido aur tick karte jao. Daam check karo aur total dekho.",
+    "title": "Kharido aur tick karte jao."
+  },
+  "R03": {
+    "headline": "Mahine ka budget|kahan gaya?",
+    "support": "Ek nazar mein balance dekho.",
+    "cta": "Family ko bhejo",
+    "caption": "🛒 Mahine ka budget kahan gaya? Ek nazar mein balance dekho.",
+    "title": "Mahine ka budget kahan gaya?"
+  },
+  "R04": {
+    "headline": "Favorites bas|ek tap mein.",
+    "support": "Roz ka samaan jaldi jodo.",
+    "cta": "Save kar lo",
+    "caption": "🛒 Favorites bas ek tap mein. Roz ka samaan jaldi jodo.",
+    "title": "Favorites bas ek tap mein."
+  },
+  "R05": {
+    "headline": "Wi-Fi nahi?|Shopping chalu.",
+    "support": "Phone ki local list offline kholo.",
+    "cta": "Launch ke liye follow karo",
+    "caption": "🛒 Wi-Fi nahi? Shopping chalu. Phone ki local list offline kholo.",
+    "title": "Wi-Fi nahi? Shopping chalu."
+  }
+}

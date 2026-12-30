@@ -1,0 +1,27 @@
+{
+  "dashboard": [
+    "8b79614fd5b8758ec31de596c26326c6344eaf2ebe3bbc599d7422320de48868",
+    "e99173aab594b02d20e070e41f3375129498fc172068407207a2ce98ce0f9cae"
+  ],
+  "lists": [
+    "da5869385994ffd145d29b1746d7818eb209890f24754d8012eb4cb0e97003d8"
+  ],
+  "shopping": [
+    "67a7664e4252b4df17cbdf42f191fe82901fc9445871c7f657cd2e1b03f991d3"
+  ],
+  "favorites": [
+    "5076dd05cc6fe245b04f92dd565c53c32588cba6efe3c5e6cdab98744439efe1"
+  ],
+  "family": [
+    "7bc4646de87bac7a69eb86e4b87f6daf3eae19771f27f1db7abd1e8b5873b2f9"
+  ],
+  "budget": [
+    "072eb5f7d9dffc224d34061b6d119ace5137c7465fa1a6167f1f9034338c2cfe"
+  ],
+  "reports": [
+    "82cd956e969c76226baa077c01f95d6e95a9e2859ffce84778c8cc0d54a56033"
+  ],
+  "reminders": [
+    "30aabf66ae19023c9abb3e719cc6b2b008ee054d2420d4c9d5fc5742e2786430"
+  ]
+}

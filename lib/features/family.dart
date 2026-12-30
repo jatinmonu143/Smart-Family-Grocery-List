@@ -1,6 +1,16 @@
 part of '../app.dart';
 
 extension Family on PageState {
+  Future<bool> confirmSync(String title, String details, String action) =>
+      confirm(
+        title,
+        '$details Supabase syncs names, roles, lists, items, notes, purchases '
+        'and budgets with all household members, including viewers. '
+        'Updates can run in the background and send offline edits when '
+        'you reconnect. Members can keep downloaded copies.',
+        action,
+      );
+
   Widget memberTile(Entry m) {
     final spent = b
         .stats(DateTime.now())
@@ -193,6 +203,7 @@ extension Family on PageState {
           ),
           small('${b.pending} pending changes'),
         ], hero: true),
+        link('Privacy policy', () => push('/privacy')),
         if (!configured) ...[
           heading('Family sync is not configured'),
           const Text(
@@ -203,7 +214,11 @@ extension Family on PageState {
           ], pad: 2),
         ] else if (!signed) ...[
           const Text(
-            'Internet access is required for account changes and invitations. Your local lists remain available offline.',
+            'Supabase receives your email and password to sign you in. '
+            'Its service logs can include your IP address and approximate region. '
+            'Signing in can resume background sync of lists, member details, '
+            'purchases and budgets in previously connected households. '
+            'You can keep using local lists without signing in.',
           ),
           field('email', 'Email'),
           field('password', 'Password', secret: true),
@@ -228,9 +243,11 @@ extension Family on PageState {
               action(
                 'Enable family sync',
                 () => run(() async {
-                  if (await confirm(
+                  if (await confirmSync(
                     'Share this household?',
-                    'Upload lists, members, budgets and purchases to your configured account?',
+                    'This uploads the existing household, including local '
+                        'profiles and entries marked deleted.',
+                    'Enable sync',
                   )) {
                     await sync.enable(b);
                   }
@@ -252,7 +269,17 @@ extension Family on PageState {
               SwitchListTile(
                 title: const Text('Synchronize this household'),
                 value: enabled,
-                onChanged: (v) => run(() => sync.pause(b, !v)),
+                onChanged: (v) => run(() async {
+                  if (v &&
+                      !await confirmSync(
+                        'Resume family sync?',
+                        'Pending changes may upload now.',
+                        'Resume',
+                      )) {
+                    return;
+                  }
+                  await sync.pause(b, !v);
+                }),
               ),
               if (enabled)
                 action('Sync now', () => run(() => sync.synchronize())),
@@ -288,6 +315,13 @@ extension Family on PageState {
                 if (b.homes.any((e) => e.id == target)) {
                   await repo.set('current', target);
                 } else {
+                  if (!await confirmSync(
+                    'Connect this household?',
+                    'This downloads shared records to this device.',
+                    'Connect',
+                  )) {
+                    return;
+                  }
                   await sync.recover(target);
                 }
                 await ref.read(catalog.notifier).settled;
@@ -325,7 +359,10 @@ extension Family on PageState {
             link('Delete online account', () async {
               if (!await confirm(
                 'Delete online account?',
-                'Transfer any households you own first. Local records remain on this device.',
+                'Transfer households you own first. This removes your login '
+                    'and memberships. Local copies, shared history and profile '
+                    'details can remain. For help as a sole owner or to request '
+                    'removal of remaining data, see Privacy policy.',
                 'Delete',
               )) {
                 return;
@@ -394,6 +431,13 @@ extension Family on PageState {
             action(
               'Join household',
               () => run(() async {
+                if (!await confirmSync(
+                  'Join this household?',
+                  'Your invitation code and display name will be sent to Supabase.',
+                  'Join and sync',
+                )) {
+                  return;
+                }
                 await sync.join(input('invite'), b.label(b.me));
                 await ref.read(catalog.notifier).settled;
                 go('/family');

@@ -14,6 +14,7 @@ import 'core/domain.dart';
 import 'core/repository.dart';
 import 'core/theme.dart';
 import 'core/platform.dart';
+import 'core/privacy.dart';
 import 'core/sync.dart';
 import 'core/transfer.dart';
 part 'app/components.dart';
@@ -103,6 +104,7 @@ const routes = [
   'settings',
   'appearance',
   'help',
+  'privacy',
 ];
 GoRouter makeRouter(bool ready) => GoRouter(
   initialLocation: ready ? '/home' : '/intro',
@@ -375,6 +377,7 @@ class PageState extends ConsumerState<Screen> {
       (await showDialog<bool>(
         context: context,
         builder: (c) => AlertDialog(
+          scrollable: true,
           title: Text(title),
           content: Text(message),
           actions: [
@@ -421,7 +424,7 @@ class PageState extends ConsumerState<Screen> {
   @override
   Widget build(BuildContext context) {
     final book = ref.watch(catalog);
-    if (!book.ready && !['intro', 'setup'].contains(path)) {
+    if (!book.ready && !['intro', 'setup', 'privacy'].contains(path)) {
       return const SizedBox.shrink();
     }
     if (id.isNotEmpty && book.get(id) == null) {
@@ -454,6 +457,7 @@ class PageState extends ConsumerState<Screen> {
       'settings' || 'appearance' => settings(),
       'backup' || 'transfer' => transfer(),
       'help' => help(),
+      'privacy' => privacy(),
       _ => throw StateError('Unknown route'),
     };
   }
