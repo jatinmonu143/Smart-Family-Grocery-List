@@ -22,6 +22,7 @@ dependencies:
   csv: ^6.0.0
   cryptography: ^2.9.0
   collection: ^1.19.1
+  realtime_client: ^2.13.2
 dev_dependencies:
   flutter_test:
     sdk: flutter

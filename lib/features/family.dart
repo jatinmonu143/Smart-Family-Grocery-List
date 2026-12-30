@@ -166,6 +166,7 @@ extension Family on PageState {
 
   Widget account() {
     final enabled = b.linked && b.link['enabled'] == 1;
+    final removed = b.link['role'] == 'Removed';
     final sign = path == 'account';
     final invite = path == 'invite';
     final configured = Cloud.configured;
@@ -216,6 +217,7 @@ extension Family on PageState {
                   create,
                 );
                 controller('password').clear();
+                repo.updated();
                 change('user', await sync.remote.identity());
               }),
               outline: create,
@@ -234,7 +236,19 @@ extension Family on PageState {
                   }
                 }),
               ),
-            if (b.linked) ...[
+            if (removed) ...[
+              const Text(
+                'The last downloaded copy is read-only. You can keep it as a separate local household.',
+              ),
+              action('Keep local copy', () async {
+                if (await confirm(
+                  'Disconnect household?',
+                  'Keep the records on this device and stop sharing changes?',
+                )) {
+                  await run(() => sync.detach(b));
+                }
+              }),
+            ] else if (b.linked) ...[
               SwitchListTile(
                 title: const Text('Synchronize this household'),
                 value: enabled,
@@ -286,7 +300,7 @@ extension Family on PageState {
               () => push('/invite'),
               outline: true,
             ),
-            if (b.linked && !b.owner)
+            if (b.linked && !b.owner && !removed)
               action('Leave shared household', () async {
                 if (!await confirm(
                   'Leave household?',
@@ -302,6 +316,7 @@ extension Family on PageState {
             action(
               'Sign out',
               () => run(() async {
+                sync.stopWatching();
                 await sync.auth.signOut();
                 change('user', '');
               }),
@@ -323,6 +338,7 @@ extension Family on PageState {
                     await sync.detach(local);
                   }
                 }
+                sync.stopWatching();
                 await sync.auth.signOut();
                 change('user', '');
               });

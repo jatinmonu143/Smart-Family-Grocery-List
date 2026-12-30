@@ -41,6 +41,11 @@ android {
         }
     }
     buildTypes {
+        debug {
+            if (providers.gradleProperty("grocerySyncPair").orNull == "true") {
+                applicationIdSuffix = ".synctest"
+            }
+        }
         release {
             signingConfig = signingConfigs.getByName(if (signingFile.exists()) "upload" else "debug")
         }

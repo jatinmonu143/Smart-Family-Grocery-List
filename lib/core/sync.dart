@@ -10,6 +10,7 @@ import 'package:http/http.dart' as http;
 
 import 'domain.dart';
 import 'database.dart';
+import 'live_updates.dart';
 import 'repository.dart';
 
 const endpoint = String.fromEnvironment('SUPABASE_URL');
@@ -20,10 +21,37 @@ abstract interface class Transport {
   Future<String?> identity();
 }
 
+/// An authenticated request was explicitly refused by the household RPC.
+/// Transport failures or expired sessions must never revoke offline access.
+class MembershipRevoked extends Problem {
+  const MembershipRevoked() : super('Household access was removed.');
+}
+
+class ViewerWriteDenied extends Problem {
+  const ViewerWriteDenied() : super('Viewers can only read shared data.');
+}
+
 class Cloud implements Transport {
   final vault = const FlutterSecureStorage();
-  static bool get configured =>
-      endpoint.startsWith('https://') && publicKey.isNotEmpty;
+  static bool get configured {
+    final uri = Uri.tryParse(endpoint);
+    if (uri == null ||
+        uri.host.isEmpty ||
+        publicKey.isEmpty ||
+        uri.userInfo.isNotEmpty ||
+        uri.hasQuery ||
+        uri.hasFragment) {
+      return false;
+    }
+    // 10.0.2.2 is the Android emulator alias for the host's loopback.
+    return uri.scheme == 'https' ||
+        (kDebugMode &&
+            uri.scheme == 'http' &&
+            uri.host == '10.0.2.2' &&
+            uri.hasPort &&
+            const bool.fromEnvironment('SUPABASE_EMULATOR'));
+  }
+
   Future<Data> request(String path, Data body, [String? token]) async {
     require(
       configured,
@@ -42,6 +70,25 @@ class Cloud implements Transport {
         .timeout(const Duration(seconds: 18));
     if (result.statusCode == 401) throw const Problem('Please sign in again.');
     if (result.statusCode >= 400) {
+      if (path == 'rest/v1/rpc/family' && result.statusCode == 400) {
+        final response = jsonDecode(result.body);
+        if (response is Data && response['code'] == 'P0001') {
+          switch (response['message']) {
+            case 'No membership':
+              throw const MembershipRevoked();
+            case 'Read only':
+              throw const ViewerWriteDenied();
+            case 'Owner required':
+              throw const Problem('Only the household owner can do this.');
+            case 'Invalid invitation':
+              throw const Problem(
+                'Invitation invalid, expired or already used.',
+              );
+            case 'Invalid change':
+              throw const Problem('The server rejected this household change.');
+          }
+        }
+      }
       throw const Problem(
         'Request declined. Check your account, membership or invitation and try again.',
       );
@@ -129,11 +176,55 @@ class SyncService extends ChangeNotifier {
   SyncService(this.repo, {Transport? transport})
     : remote = transport ?? Cloud();
   Cloud get auth => remote as Cloud;
+  late final live = LiveUpdates(automatic);
+  int _generation = 0;
+  void stopWatching() {
+    _generation++;
+    live.stop();
+  }
+
+  @override
+  void dispose() {
+    stopWatching();
+    super.dispose();
+  }
+
+  Future<void> watch(Book b) async {
+    final generation = ++_generation;
+    if (!Cloud.configured || remote is! Cloud || b.link['enabled'] != 1) {
+      live.stop();
+      return;
+    }
+    try {
+      // Use the session already refreshed by the RPC transport. Never race
+      // two refreshes when starting the foreground subscription.
+      final session = await auth.session();
+      if (generation != _generation) return;
+      if (session['uid'] != b.link['account'] || session['access'] == null) {
+        live.stop();
+        return;
+      }
+      await live.watch(
+        endpoint: endpoint,
+        publicKey: publicKey,
+        house: b.home.id,
+        token: session['access'],
+        cursor: b.link['cursor'],
+        pending: b.pending > 0,
+      );
+    } on Object {
+      // Resume checks and periodic pulls remain available without Realtime.
+      if (generation == _generation) live.stop();
+    }
+  }
+
   bool syncing = false;
   String status = '';
   DateTime retryAt = DateTime(2000);
   String label(Book b) => !b.linked
       ? 'Local only'
+      : b.link['role'] == 'Removed'
+      ? 'Household access was removed.'
       : b.link['enabled'] == 0
       ? 'Sync paused'
       : syncing
@@ -318,7 +409,7 @@ class SyncService extends ChangeNotifier {
         final edits = {for (final id in tokens.keys) id: view.records[id]!};
         require(
           edits.values.every((e) => view.allows(e.kind)),
-          'Your role changed. Export local edits before rejoining.',
+          'Your role changed. Your local edits are saved. Ask the owner to restore editing access.',
         );
         final incoming = <String, Entry>{};
         for (final raw in response['changes']) {
@@ -380,9 +471,15 @@ class SyncService extends ChangeNotifier {
       if (b.linked) {
         await repo.db.update(
           'links',
-          {'retries': tries},
-          where: 'house=?',
-          whereArgs: [b.home.id],
+          {
+            'retries': tries,
+            if (e is MembershipRevoked) ...{'role': 'Removed', 'enabled': 0},
+            // A replay rejected after a downgrade was never applied. Keep
+            // the outbox and re-evaluate it on the next authenticated pull.
+            if (e is ViewerWriteDenied) ...{'role': 'Viewer', 'batch': null},
+          },
+          where: 'house=? AND account=?',
+          whereArgs: [b.home.id, b.link['account']],
         );
       }
       throw Problem(status);

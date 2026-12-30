@@ -9,6 +9,7 @@
 - [x] 8. Preferences, backup and exchange
 - [x] 9. Review phone layouts, themes and accessibility
 - [x] 10. Tests, Android builds and handoff
+- [x] 11. Supabase Auth, Realtime, offline recovery, conflicts and permissions with two Android emulators on the local backend
 
 
 ## Deployment checks still open

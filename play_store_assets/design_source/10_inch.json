@@ -1,0 +1,19 @@
+{
+  "profile": "Nexus 10",
+  "sdk": 35,
+  "size": [
+    1440,
+    2560
+  ],
+  "density": 300,
+  "frames": {
+    "dashboard": "768.0x1365.3",
+    "lists": "768.0x1365.3",
+    "shopping": "768.0x1365.3",
+    "favorites": "768.0x1365.3",
+    "family": "768.0x1365.3",
+    "budget": "768.0x1365.3",
+    "reports": "768.0x1365.3",
+    "reminders": "768.0x1365.3"
+  }
+}

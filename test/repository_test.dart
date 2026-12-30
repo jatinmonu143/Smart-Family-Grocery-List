@@ -13,7 +13,9 @@ class FakeServer implements Transport {
   final Map<String, Data> rows = {};
   final Map<String, int> batches = {};
   var offline = false;
+  var revoked = false;
   var failAck = false;
+  var failBeforeCommit = false;
   var role = 'Owner';
   int revision = 0;
   @override
@@ -21,6 +23,7 @@ class FakeServer implements Transport {
   @override
   Future<Data> call(String op, Data args) async {
     if (offline) throw const SocketException('offline');
+    if (revoked) throw const MembershipRevoked();
     if (op == 'create') return {'role': role};
     if (op == 'pull') {
       return {
@@ -30,10 +33,11 @@ class FakeServer implements Transport {
       };
     }
     if (op == 'push') {
+      if (failBeforeCommit) throw const SocketException('connection lost');
       final id = args['batch'] as String;
       if (batches.containsKey(id)) return {'cursor': batches[id]};
       if (args['cursor'] != revision) return {'stale': true};
-      if (role == 'Viewer') throw const Problem('Permission denied');
+      if (role == 'Viewer') throw const ViewerWriteDenied();
       for (final e in args['changes']) {
         rows[e['id']] = e;
       }
@@ -316,6 +320,59 @@ void main() {
       await expectLater(r.save(b, [milk()]), throwsA(isA<Problem>()));
     },
   );
+
+  test(
+    'revocation locks a linked household without losing offline edits',
+    () async {
+      final server = FakeServer();
+      final service = SyncService(r, transport: server);
+      await service.enable(b);
+      server.role = 'Editor';
+      await service.synchronize();
+      server.offline = true;
+      await expectLater(service.synchronize(), throwsA(isA<Problem>()));
+      final editor = await r.read();
+      expect(editor.edit, isTrue);
+      await r.save(editor, [milk()]);
+      server.offline = false;
+      server.revoked = true;
+      await expectLater(service.synchronize(), throwsA(isA<Problem>()));
+      final locked = await r.read();
+      expect(locked.edit, isFalse);
+      expect(locked.link['enabled'], 0);
+      expect(locked.pending, 1);
+      expect(service.label(locked), contains('removed'));
+      await expectLater(r.save(editor, [milk()]), throwsA(isA<Problem>()));
+      await service.detach(locked);
+      final copy = await r.read();
+      expect(copy.linked, isFalse);
+      expect(copy.items(list.id).single.name, 'Milk');
+      expect(copy.pending, 0);
+    },
+  );
+  test('a rejected in-flight batch stays queued through a downgrade', () async {
+    final server = FakeServer();
+    final service = SyncService(r, transport: server);
+    await service.enable(b);
+    server.role = 'Editor';
+    await service.synchronize();
+    await r.save(await r.read(), [milk()]);
+    server.failBeforeCommit = true;
+    await expectLater(service.synchronize(), throwsA(isA<Problem>()));
+    expect((await r.read()).link['batch'], isNotNull);
+    server.failBeforeCommit = false;
+    server.role = 'Viewer';
+    await expectLater(service.synchronize(), throwsA(isA<Problem>()));
+    final viewer = await r.read();
+    expect(viewer.edit, isFalse);
+    expect(viewer.link['batch'], isNull);
+    expect(viewer.pending, 1);
+    expect(server.batches.length, 1);
+    server.role = 'Editor';
+    await service.synchronize();
+    expect((await r.read()).pending, 0);
+    expect(server.batches.length, 2);
+  });
 
   test(
     'another database can recover and incrementally share the household',

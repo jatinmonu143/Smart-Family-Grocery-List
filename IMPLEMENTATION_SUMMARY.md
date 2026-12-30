@@ -16,7 +16,7 @@ Smart Family Grocery List 1.0.0+1 is an Android Flutter project with application
 
 The database uses UUID-addressed records with indexed projections and embedded receipt lines. This keeps checkout and backup records self-contained. See [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md). Each active household snapshot is read into memory, so unusually large histories should be profiled before broad deployment.
 
-The optional service uses a SQL RPC over HTTPS with revision polling. The Android background job runs only for linked households. The standard binaries were built without server configuration. They support local profiles and static sharing. Live authentication, remote account changes, push infrastructure and real multi-device behavior were outside the verified environment. There is no remote push integration.
+Supabase Realtime signals household revisions. An authenticated SQL RPC fetches changes and checks permissions. Periodic polling covers missed events. The Android background job runs only for linked households. Two Android emulators exercised Auth, Realtime, PostgreSQL, permissions, airplane mode and conflicts against a local Supabase instance. The emulator APK is configured for the development Mac. Standard builds without service configuration support local profiles and static sharing. Hosted deployment and remote push delivery remain outside the verified environment.
 
 Android alarms use native Kotlin and local clock rules. They are inexact. The notification center describes scheduled events and budget status, without assuming system delivery. Device backups and CSV files are readable unless an encrypted application backup is explicitly chosen.
 

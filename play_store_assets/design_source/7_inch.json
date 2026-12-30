@@ -1,0 +1,19 @@
+{
+  "profile": "Nexus 7 2013",
+  "sdk": 35,
+  "size": [
+    1224,
+    2176
+  ],
+  "density": 320,
+  "frames": {
+    "dashboard": "612.0x1088.0",
+    "lists": "612.0x1088.0",
+    "shopping": "612.0x1088.0",
+    "favorites": "612.0x1088.0",
+    "family": "612.0x1088.0",
+    "budget": "612.0x1088.0",
+    "reports": "612.0x1088.0",
+    "reminders": "612.0x1088.0"
+  }
+}

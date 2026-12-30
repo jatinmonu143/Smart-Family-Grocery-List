@@ -55,3 +55,9 @@ app.*.map.json
 key.properties
 .env.*
 !.env.example
+
+# Supabase CLI project state and locally generated credentials
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+.sync-lab/

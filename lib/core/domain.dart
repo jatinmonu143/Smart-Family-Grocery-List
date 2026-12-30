@@ -359,7 +359,7 @@ class Book {
   bool enabled(String k, [bool d = true]) => prefs[k] as bool? ?? d;
   bool get linked => link.isNotEmpty;
   bool get owner => !linked || link['role'] == 'Owner';
-  bool get edit => !linked || link['role'] != 'Viewer';
+  bool get edit => owner || link['role'] == 'Editor';
   bool allows(String kind) =>
       !sharedKinds.contains(kind) ||
       owner ||

@@ -35,7 +35,8 @@ Use an emulator ID from the device list, for example `emulator-5554`. On a fresh
 | `lib/core/sync.dart`, `platform.dart`, `transfer.dart` | Authenticated sync, Android bridge, CSV and backup formats |
 | `lib/features/` | Dashboard, onboarding, lists, grocery items, shopping, finance, household, reminders and settings screens |
 | `android/app/src/main/` | Adaptive icon, launch resources, alarms, permission flow and network-constrained jobs |
-| `supabase/` | Optional backend migration and isolated SQL test |
+| `supabase/` | Household and Realtime migrations, plus isolated SQL tests |
+| `tool/` | Local Supabase launcher and two-emulator sync tests |
 | `assets/images/` | Optimized local artwork from the supplied Stitch export |
 
 SQLite is authoritative for local reads and writes. A changed repository publishes a refresh to Riverpod after commit. Each state contains the selected household, its records and a per-currency summary cache. The UI uses separate navigation stacks for Home, Lists, Budget, Family and More. The [database guide](DATABASE_SCHEMA.md) explains projections, relationships, transactions and migrations. See the [screen map](UI_COMPONENTS.md) for the complete inventory.
@@ -46,7 +47,7 @@ SQLite is authoritative for local reads and writes. A changed repository publish
 - `flutter_riverpod` manages state and injects the repository. `go_router` keeps each main tab’s navigation state.
 - `sqflite` and `path` handle the sandboxed database. `uuid`, `collection` and `intl` support identifiers, structural comparisons and display formatting.
 - `csv`, `file_picker` and `share_plus` support data exchange through Android document and share interfaces. `cryptography` provides optional encrypted backups.
-- `http` accesses Supabase Auth and a PostgreSQL RPC only in configured builds. `flutter_secure_storage` stores account session credentials separately from the database.
+- `http` accesses Supabase Auth and a PostgreSQL RPC in configured builds. `realtime_client` subscribes to household revisions. `flutter_secure_storage` stores account session credentials separately from the database.
 - `flutter_test`, `integration_test`, `sqflite_common_ffi` and `flutter_lints` support automated checks. Commit `pubspec.lock` with source changes.
 
 ## Notifications
@@ -73,7 +74,7 @@ Use a current household category, the selected currency, up to three quantity de
 
 ## Optional collaboration
 
-Follow [SYNC_SETUP.md](SYNC_SETUP.md) to deploy the database function, enable email authentication and build with a public client key. The default APKs use local profiles and static sharing. No live backend or user credentials were supplied. The [test report](TEST_REPORT.md) distinguishes emulator, test-double and PostgreSQL checks from hosted service verification.
+For local live sync on the development Mac, run `python3 tool/local_supabase.py start` and `flutter run --dart-define-from-file=.sync-lab/emulator.json` on an Android emulator. [SYNC_SETUP.md](SYNC_SETUP.md) includes two-device setup, test commands and hosted deployment instructions. Builds without configuration use local profiles and static sharing. See the [test report](TEST_REPORT.md) for the paired Android results.
 
 ## Test and build
 

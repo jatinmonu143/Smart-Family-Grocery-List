@@ -163,10 +163,13 @@ class _AppState extends ConsumerState<GroceryApp> with WidgetsBindingObserver {
   late final router = makeRouter(ref.read(initial).ready);
   Timer? timer;
   bool ticking = false;
+  SyncService? foregroundSync;
+  bool active = true;
   @override
   void initState() {
     super.initState();
     if (widget.platform) {
+      foregroundSync = ref.read(syncService);
       WidgetsBinding.instance.addObserver(this);
       Device.onOpen = (payload) async {
         final parts = payload.split('|');
@@ -195,6 +198,7 @@ class _AppState extends ConsumerState<GroceryApp> with WidgetsBindingObserver {
       };
       Device.listen();
       WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && active) foregroundSync?.watch(ref.read(catalog));
         tick();
       });
       timer = Timer.periodic(const Duration(seconds: 25), (_) => tick());
@@ -203,14 +207,19 @@ class _AppState extends ConsumerState<GroceryApp> with WidgetsBindingObserver {
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState s) {
+    if (s == AppLifecycleState.paused || s == AppLifecycleState.detached) {
+      active = false;
+      foregroundSync?.stopWatching();
+    }
     if (s == AppLifecycleState.resumed) {
+      active = true;
       ref.read(catalog.notifier).reload();
       tick();
     }
   }
 
   Future<void> tick() async {
-    if (!mounted || ticking) return;
+    if (!mounted || !active || ticking) return;
     ticking = true;
     try {
       final b = ref.read(catalog);
@@ -228,6 +237,7 @@ class _AppState extends ConsumerState<GroceryApp> with WidgetsBindingObserver {
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    foregroundSync?.stopWatching();
     timer?.cancel();
     router.dispose();
     super.dispose();
@@ -237,6 +247,7 @@ class _AppState extends ConsumerState<GroceryApp> with WidgetsBindingObserver {
   Widget build(BuildContext context) {
     if (widget.platform) {
       ref.listen(catalog, (old, b) {
+        if (active) foregroundSync?.watch(b);
         Device.reconcile(ref.read(repository), b);
       });
     }

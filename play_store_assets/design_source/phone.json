@@ -1,0 +1,19 @@
+{
+  "profile": "Nexus 5X",
+  "sdk": 35,
+  "size": [
+    1080,
+    1920
+  ],
+  "density": 360,
+  "frames": {
+    "dashboard": "480.0x853.3",
+    "lists": "459.6x817.0",
+    "shopping": "459.6x817.0",
+    "favorites": "480.0x853.3",
+    "family": "480.0x853.3",
+    "budget": "459.6x817.0",
+    "reports": "459.6x817.0",
+    "reminders": "459.6x817.0"
+  }
+}
