@@ -1,0 +1,162 @@
+[
+  {
+    "file": "videos/01_app_tour.mp4",
+    "sha256": "a43ca52b009f43cb04ebb750b29c896714e7159deba074bb137b4c0fbcbd5f49",
+    "bytes": 12241676,
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "nb_frames": "751"
+    },
+    "loudness_LUFS": -15.9,
+    "true_peak_dBTP": -4.2,
+    "full_decode": true,
+    "fast_start": true,
+    "cover_match": true,
+    "black_or_frozen_sections": false
+  },
+  {
+    "file": "videos/02_shopping_mode.mp4",
+    "sha256": "664605f06dce69c0662e6be464479792eedac469f19efcbfa6f81107b38d6270",
+    "bytes": 11533897,
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "nb_frames": "751"
+    },
+    "loudness_LUFS": -16.0,
+    "true_peak_dBTP": -3.7,
+    "full_decode": true,
+    "fast_start": true,
+    "cover_match": true,
+    "black_or_frozen_sections": false
+  },
+  {
+    "file": "videos/03_monthly_budget.mp4",
+    "sha256": "1b1905bcd89d86880e2e9223655140fcd67382ba37d041258167c921832ee96b",
+    "bytes": 11907488,
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "nb_frames": "751"
+    },
+    "loudness_LUFS": -15.9,
+    "true_peak_dBTP": -2.1,
+    "full_decode": true,
+    "fast_start": true,
+    "cover_match": true,
+    "black_or_frozen_sections": false
+  },
+  {
+    "file": "videos/04_quick_add.mp4",
+    "sha256": "f46c019ad9530f59f25fa67204702f15a20247102a021c659d72d67064c2c62f",
+    "bytes": 10094949,
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "nb_frames": "751"
+    },
+    "loudness_LUFS": -16.1,
+    "true_peak_dBTP": -1.3,
+    "full_decode": true,
+    "fast_start": true,
+    "cover_match": true,
+    "black_or_frozen_sections": false
+  },
+  {
+    "file": "videos/05_offline_shopping.mp4",
+    "sha256": "9a10502bead6d265a4c6e8fa3f955e5d36d42d98f651080776acb487e2bea1d0",
+    "bytes": 12933256,
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1",
+      "duration": "16.000000",
+      "nb_frames": "480"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "16.000000",
+      "nb_frames": "751"
+    },
+    "loudness_LUFS": -15.9,
+    "true_peak_dBTP": -5.8,
+    "full_decode": true,
+    "fast_start": true,
+    "cover_match": true,
+    "black_or_frozen_sections": false
+  }
+]
